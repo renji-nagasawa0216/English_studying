@@ -18,7 +18,7 @@
 | 副詞的（目的） | I study to learn about the world. | 世界について学ぶために勉強します。 |
 | 副詞的（感情の理由） | I'm glad to see you. | 会えてうれしいです。 |
 
-to の直後が動詞の原形ならto不定詞の可能性、名詞なら前置詞 to の可能性がある。**I go to school.（学校へ行きます）** の to は前置詞。**I want to go.（行きたいです）** の to は不定詞の印。
+to の直後が動詞の原形ならto不定詞の可能性、名詞・動名詞なら前置詞 to の可能性がある。**I go to school.（学校へ行きます）** の to は前置詞。**I want to go.（行きたいです）** の to は不定詞の印。
 
 ## 9.6 形式主語 It と意味上の主語
 **It is easy to use this app.（このアプリを使うことは簡単です）** の It は後ろの長い不定詞を先取りする形式主語。**It is difficult for me to read this book.（私にとってこの本を読むのは難しいです）**。for me は read する人を示す。直訳して It を「それ」としなくてよい。
