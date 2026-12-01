@@ -4,7 +4,7 @@
 ## 8.2 比較級・最上級
 **Ken is taller than Tom.（ケンはトムより背が高いです）** は2者を比べる比較級。**Ken is the tallest in his class.（ケンはクラスで一番背が高いです）** は範囲内の最上級。**as tall as（～と同じくらい背が高い）** は原級を用いる。長い形容詞は **more beautiful / most beautiful**、不規則形は **good → better → best**。比較表現で何を比べているかを意識する。
 ## 8.3 よく使う比較
-**This book is less expensive than that one.（この本はあちらの本より高くありません）** は less＋形容詞。**I like apples better than oranges.（私はオレンジよりリンゴが好きです）** では better を使う。
+**This book is less expensive than that one.（この本はあちらの本より安いです）** は less＋形容詞。**I like apples better than oranges.（私はオレンジよりリンゴが好きです）** では better を使う。
 
 ## 8.4 節と節の関係
 | 接続詞 | 関係 | 英文（和訳） |

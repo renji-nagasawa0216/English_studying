@@ -13,7 +13,7 @@
 過去形：現在から切り離された過去の出来事・状態に注目。現在完了：過去と現在のつながりに注目。現在完了進行形：現在まで続く活動の経過に注目。否定は **I haven't finished.（私はまだ終えていません）**、疑問は **Have you finished?（もう終えましたか）**。
 
 ## 5.7 動詞の形を作る
-規則動詞の過去形・過去分詞は多くが -ed。live → lived（住む）、study → studied（勉強する）、stop → stopped（止まる）。短い強勢のある母音＋子音で終わる一部の語では子音字を重ねる。不規則動詞は三つの形を別に覚える。
+規則動詞の過去形・過去分詞は多くが -ed。live → lived（住む）、study → studied（勉強する）、stop → stopped（止まる）。短い母音を含む強勢音節が母音字1つ＋子音字1つで終わる場合、stop → stopped のように最後の子音字を重ねることが多い。w、x、y で終わる場合などは重ねない。不規則動詞は三つの形を別に覚える。
 -ing形は read → reading、make → making、run → running、lie → lying。最後の発音しない e を落とすなどの規則があるが、see → seeing のような例外もある。
 
 | 形 | 用例 | 和訳 |
@@ -54,7 +54,7 @@ read は綴りが同じでも原形 /riːd/、過去形・過去分詞 /red/ と
 
 ## 5.13 現在形と進行形の使い分け
 The earth goes around the sun.（地球は太陽の周りを回ります）は一般的な事実、I like this song.（私はこの曲が好きです）は現在の状態を述べる。現在形は習慣だけではない。
-I play tennis on Sundays.（日曜にはテニスをします）と I am playing tennis now.（今テニスをしています）を比べる。進行形は be を省けない。I am not playing tennis.（私はテニスをしていません）、Are you playing tennis?（あなたはテニスをしていますか）では be の位置が変わる。過去形の否定・疑問は did、過去進行形は was/were を使う。
+I play tennis on Sundays.（日曜にはテニスをします）と I am playing tennis now.（今テニスをしています）を比べる。進行形は be を省けない。I am not playing tennis.（私はテニスをしていません）、Are you playing tennis?（あなたはテニスをしていますか）では be の位置が変わる。一般動詞の過去形の否定・疑問は did、be動詞の過去形や過去進行形の否定・疑問は was/were を使う。
 
 ## 参考資料
 - [British Council Past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple)

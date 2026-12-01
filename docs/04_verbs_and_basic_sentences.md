@@ -22,7 +22,7 @@ be動詞の疑問文では be を前に出し、一般動詞の現在形では d
 **Are you from Japan?（日本出身ですか）** に **Yes, I am.（はい）**、**No, I'm not.（いいえ）**。質問の you と答えの I は話し手が交代するため。肯定の短い答えで Yes, I'm. とは通常言わない。**Was she at home?（彼女は家にいましたか）** には **Yes, she was.（はい）**。
 
 ## 4.7 三人称単数現在の作り方
-I と you 以外の単数（he/she/it、Ken、my motherなど）を三人称単数という。現在形の一般動詞は主語が三人称単数なら語尾を変える。play → plays、watch → watches、study → studies、have → has、do → does、go → goes。子音字＋yは y を i に変えて -es、母音字＋y は通常 -s。
+I と you 以外の単数（he/she/it、Ken、my motherなど）を三人称単数という。肯定の平叙文で一般動詞が現在形なら、主語が三人称単数のとき語尾を変える。play → plays、watch → watches、study → studies、have → has、do → does、go → goes。子音字＋yは y を i に変えて -es、母音字＋y は通常 -s。
 
 **Emi studies English.（エミは英語を勉強します）** と **Emi and Ken study English.（エミとケンは英語を勉強します）**。二人なら複数。**Does Emi study English?（エミは英語を勉強しますか）** では時制・一致の印が does にあるため study は原形。
 

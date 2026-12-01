@@ -6,7 +6,7 @@
 ## 1.3 単語・文・句読点
 **cat**（猫）は単語、**The cat sleeps.（その猫は眠ります）**は文。英語の文は通常大文字で始め、平叙文ではピリオド（.）、疑問文では疑問符（?）を付ける。**I'm** は **I am** の短縮形で、アポストロフィは省略部分を示す。
 ## 1.4 英語の音
-母音は口の中で空気の通りを大きく妨げず発する音、子音は空気の流れを狭めたり止めたりする音。a, e, i, o, u は母音を表す代表的な文字だが、**文字と音は別**。英語のアクセントは語内の強く発音する音節を指す。音節は発音のまとまりで、**table**（テーブル）は通常二音節。聞き取りでは強弱と文末のイントネーション（声の上がり下がり）にも注意する。
+母音は口の中で空気の通りを大きく妨げず発する音、子音は空気の流れを狭めたり止めたりする音。a, e, i, o, u は母音を表す代表的な文字だが、**文字と音は別**。語強勢（単語のアクセント）は、語の中でどの音節を目立たせるかを示す。音節は発音のまとまりで、**table**（テーブル）は通常二音節。聞き取りでは強弱と文末のイントネーション（声の上がり下がり）にも注意する。
 ## 1.5 品詞への入り口
 名詞は人・物・場所などを示す語（**book** 本）、動詞は動作や状態を述べる語（**read** 読む）、形容詞は名詞の性質を表す語（**big** 大きい）、副詞は動詞・形容詞などを詳しくする語（**slowly** ゆっくり）。代名詞（**she** 彼女は）、前置詞（**in** ～の中に）、接続詞（**and** そして）も重要。品詞は語が文で果たす役割であり、同じ綴りが異なる品詞になることもある。
 ## 1.6 小さな英文を読む
@@ -46,7 +46,7 @@
 解答: 1. I live in Japan.（私は日本に住んでいます） 2. 形容詞 3. 私の姉（妹）は音楽が好きです。 4. 疑問符（?）。
 
 ## 1.11 数字・日付・時刻
-基数は個数、序数は順番を表す。one（1）、two（2）、three（3）、four（4）、five（5）、six（6）、seven（7）、eight（8）、nine（9）、ten（10）、eleven（11）、twelve（12）。thirteen〜nineteen は13〜19、twenty / thirty / forty / fifty / sixty / seventy / eighty / ninety は20〜90の十の位、hundred は100、thousand は1000、zero は0。twenty-one（21）のように十の位と一の位を結ぶ。two hundred（200）の hundred に複数の s は付けない。
+基数は個数、序数は順番を表す。one（1）、two（2）、three（3）、four（4）、five（5）、six（6）、seven（7）、eight（8）、nine（9）、ten（10）、eleven（11）、twelve（12）。thirteen（13）、fourteen（14）、fifteen（15）、sixteen（16）、seventeen（17）、eighteen（18）、nineteen（19）と続く。twenty / thirty / forty / fifty / sixty / seventy / eighty / ninety は20〜90の十の位、hundred は100、thousand は1000、zero は0。twenty-one（21）のように十の位と一の位を結ぶ。two hundred（200）の hundred に複数の s は付けない。
 序数は first（1番目）、second（2番目）、third（3番目）、fourth（4番目）、fifth（5番目）、eighth（8番目）、ninth（9番目）、twelfth（12番目）のように変化する。綴りの違いに注意する。21st は twenty-first。
 - What time is it?（今何時ですか）— It's seven thirty.（7時30分です）
 - What's the date today?（今日は何日ですか）— It's May tenth.（5月10日です）

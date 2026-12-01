@@ -1,6 +1,6 @@
 # 第3章 名詞と代名詞
 ## 3.1 名詞の数
-**a book**（1冊の本）、**two books**（2冊の本）。数えられる名詞は通常1個なら単数、2個以上なら複数。複数形には -s / -es を付ける場合が多いが **child → children**（子供）、**mouse → mice**（ねずみ）のような不規則変化もある。単数の普通名詞には通常 a/an/the/my などの限定する語が必要で、**I have book.** は標準的には誤文。
+**a book**（1冊の本）、**two books**（2冊の本）。可算名詞は通常1個なら単数、2個以上なら複数。zero books（本0冊）、no books（本がない）のように0個の場合にも複数形を使う。複数形には -s / -es を付ける場合が多いが **child → children**（子供）、**mouse → mice**（ねずみ）のような不規則変化もある。単数の普通名詞には通常 a/an/the/my などの限定する語が必要で、**I have book.** は標準的には誤文。
 ## 3.2 冠詞
 **I have a pen.（私はペンを1本持っています）** の a は聞き手にどのペンか特定されていないことを示す。**The pen is red.（そのペンは赤いです）** は話し手と聞き手が特定できるペン。**an apple**（リンゴ1個）の an は次の音が母音の場合が基本。**an hour**（1時間）、**a university**（大学1校）のように綴りでなく発音で決まる。
 ## 3.3 数えられない名詞
@@ -34,7 +34,7 @@
 | we | us | our | ours | ourselves |
 | they | them | their | theirs | themselves |
 
-主格は主語、目的格は動詞や前置詞の目的語。**This gift is for him.（この贈り物は彼のためです）**。所有限定詞は名詞の前、所有代名詞は名詞句の代わり。**Your seat is here.（あなたの席はここです）** と **Yours is here.（あなたの席はここです）**。its（それの）と it's（it is / it hasの短縮形）を区別する。
+主格は主語、目的格は動詞や前置詞の目的語。**This gift is for him.（この贈り物は彼のためです）**。所有限定詞は名詞の前、所有代名詞は名詞句の代わり。you の再帰代名詞は1人なら yourself、2人以上なら yourselves。**Your seat is here.（あなたの席はここです）** と **Yours is here.（あなたの席はここです）**。its（それの）と it's（it is / it hasの短縮形）を区別する。
 
 ## 3.8 冠詞を付けない場合
 **Cats are friendly.（猫は人なつこいです）** は種類全般を述べる複数名詞。**Water is important.（水は大切です）** は不可算名詞一般。特定の水なら **The water in this bottle is cold.（この瓶の水は冷たいです）**。固有名詞 Japan は通常冠詞なしだが the United States のような例外もある。

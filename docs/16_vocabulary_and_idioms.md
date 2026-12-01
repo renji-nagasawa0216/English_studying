@@ -41,7 +41,7 @@ I was thirsty, so I drank a glass of water.（私はのどが渇いていたの�
 3. I'm good at ___ (swim). の空欄に入る形は？
 4. She reads a lot of books. の books は何を表す品詞か。
 
-**解答** 1. teacher（教師） 2. look for a key 3. swimming（泳ぐこと） 4. 名詞（本）。
+**解答** 1. teacher（教師） 2. look for the key / look for a key 3. swimming（泳ぐこと） 4. 名詞（本）。
 
 ## 参考資料
 

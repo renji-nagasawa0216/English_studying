@@ -11,7 +11,7 @@
 助動詞の後は原形。疑問詞の後も、その疑問詞が主語かどうかで語順が変わる。
 
 ## 6.5 助動詞の意味と形
-助動詞自体は三人称単数でも通常 -s を付けない。**She can cook.（彼女は料理ができます）** が正しく、She cans cook. は誤文。助動詞のある文は do/does なしで否定・疑問を作る。
+ここで扱う法助動詞（can、will、must など）は、三人称単数でも -s を付けない。be・do・have は助動詞として働く場合も主語などに応じて形が変わる（第4〜5章）。**She can cook.（彼女は料理ができます）** が正しく、She cans cook. は誤文。法助動詞のある文は do/does なしで否定・疑問を作る。
 
 | 助動詞 | 代表的な意味 | 例（和訳） |
 | --- | --- | --- |
@@ -20,6 +20,7 @@
 | will | 意志・予測 | It will rain tomorrow.（明日は雨でしょう） |
 | would | 丁寧な申し出など | Would you like some coffee?（コーヒーはいかがですか） |
 | may | 可能性・許可 | You may go now.（もう行ってもいいですよ） |
+| might | 可能性 | It might rain later.（あとで雨が降るかもしれません） |
 | must | 強い必要・確信 | You must be tired.（きっと疲れているでしょう） |
 | should | 助言・予想 | You should see a doctor.（医師に診てもらうとよいです） |
 | shall | 提案（Shall I/we...?） | Shall we start?（始めましょうか） |
