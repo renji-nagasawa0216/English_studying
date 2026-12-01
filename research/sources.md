@@ -4,7 +4,7 @@
 | ID | 資料 | 今回確認した範囲 | 用途と限界 |
 | --- | --- | --- | --- |
 | M1 | [中学校学習指導要領（平成29年告示）](https://www.mext.go.jp/content/1413522_002.pdf) | 外国語の本文抽出および印刷頁146〜147の画像。言語材料の列挙を確認。全編の通読ではない | 制度上の基準。外国語は第2章第9節 |
-| M2 | [中学校学習指導要領解説 外国語編](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf) | 第2章第2節の音声・語彙の抽出箇所、印刷頁33・34・119・120・137・138の画像、言語材料・活動一覧の本文 | 文・文構造・文法・音声・符号・語彙の監査の一次資料。153ページ全文を通読したわけではない |
+| M2 | [中学校学習指導要領解説 外国語編](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf) | 第2章第2節の音声・語彙・文構造・文法事項の本文抽出、印刷頁33・34・119・120・137・138の画像、言語材料・活動一覧の本文 | 文・文構造・文法・音声・符号・語彙の監査の一次資料。153ページ全文を通読したわけではない |
 | M3 | [現行学習指導要領の案内](https://www.mext.go.jp/a_menu/shotou/new-cs/1384661.htm) | 資料案内の検索抽出 | 現行資料への入口 |
 | T1 | [東京書籍 NEW HORIZON 令和7年度用](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/) | 紹介ページの本文、小中接続・読解・発信活動の説明 | 教科書の構成方針の参考。教科書本文は未確認 |
 | T2 | [東京書籍 年間指導計画作成資料](https://ten.tokyo-shoseki.co.jp/text/chu/list/keikaku/) | 公開資料一覧・令和7年度1〜3年の略案各4頁を取得。各学年の実質的な計画頁を画像で確認 | 学年別文法・場面・活動の照合。検定教科書本文は未確認 |
@@ -34,7 +34,7 @@ EJDict-hand: kujirahand/EJDict（https://github.com/kujirahand/EJDict）、配�
 
 - [開隆堂：令和7年度版中学校教科書年間指導計画作成資料](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/index.htm)
 - [Sunshine 1年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_1.pdf)、[2年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_2.pdf)、[3年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_3.pdf)：各4頁。全12頁の画像と抽出本文を確認し、主要文法・場面・活動を教材に対応付けた。検定教科書本文の全例文・全語彙を照合したわけではない。
-- CEFR-J 1.5のA1/A2を参考に日本語の意味を自作。補充113見出し語は生活・学校・社会的話題の読解に役立つ語を選び、一部B1/B2相当も含む。特定の検定教科書の完全な語彙再現ではない。既存2319語の和訳・品詞・出題形式を一巡確認し、国名、数詞、学校生活・社会的話題の不足語彙を補充した。独立した辞書照合全件・再レビューは未完了。
+- CEFR-J 1.5のA1/A2を参考に日本語の意味を自作。補充113見出し語は生活・学校・社会的話題の読解に役立つ語を選び、一部B1/B2相当も含む。特定の検定教科書の完全な語彙再現ではない。既存2319語の和訳・品詞・出題形式を一巡確認し、国名、数詞、学校生活・社会的話題の不足語彙を補充した。その後、基礎・追加の全2427見出し語の意味・品詞・出題を再読し、基本語区分を調整。独立した辞書の全語義との照合は未実施。
 
 ## 公開計画の確認資料
 - 東京書籍 NEW HORIZON 令和7年度 略案：[1年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_1.pdf?20240725=)、[2年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_2.pdf?20240725=)、[3年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_3.pdf?20240725=)。各学年の計画頁を目視確認。

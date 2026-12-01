@@ -23,6 +23,7 @@
 | SVC | He became a teacher. | 彼は教師になった。 | SがCになる |
 | SVC | You look tired. | 疲れているようですね。 | SがCに見える |
 | SVC | That bag is mine. | あのかばんは私のものだ。 | SとCが同じ物を指す |
+| SVC | This is her. | こちらが彼女です。 | 代名詞が補語になる |
 | SVO | She found it. | 彼女はそれを見つけた。 | SがOをVする |
 | SVOO | She showed me a map. | 彼女は私に地図を見せた。 | 人に物・内容を示す |
 | SVOC | We painted the wall blue. | 壁を青く塗った。 | OがCになる |
@@ -40,6 +41,7 @@
 
 SVOOにも長い目的語が入る。間接目的語（O₁）は物や情報を受け取る相手・受益者など、直接目的語（O₂）は与える物・伝える内容など。SVO₁O₂ のように二つの O を区別して書くこともある。
 - **She gave me a ticket.（彼女は私に切符をくれました）**：me が間接目的語、a ticket が直接目的語。
+- **I'll tell you that.（それをあなたに伝えます）**：you が間接目的語、that（それ）という指示代名詞が直接目的語。
 - **He taught me how to swim.（彼は私に泳ぎ方を教えました）**：how to swim が直接目的語。
 - **She told me that the store was closed.（彼女は店が閉まっていたと私に教えました）**：that節が直接目的語。
 - **Please tell me where the station is.（駅がどこにあるか教えてください）**：疑問詞節が直接目的語。

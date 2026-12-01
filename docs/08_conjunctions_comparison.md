@@ -54,7 +54,7 @@ because の後は節、because of の後は名詞句。**The game was canceled b
 
 ## 8.8 好みの比較
 I like dogs better than cats.（私は猫より犬のほうが好きです）の better は好みの程度を比べる。I like tennis the best of all sports.（すべてのスポーツの中でテニスが一番好きです）の best は最も好む対象を示す。I like tea as much as coffee.（紅茶もコーヒーと同じくらい好きです）では much の原級を使う。副詞の最上級では the を付けないこともある（I like tennis best.）。
-比較の対象が種類全体か具体的な物かを考える。He is taller than any other boy in his class.（彼はクラスのほかのどの男子より背が高いです）では自分自身を除くため other を付ける。
+**This room is twice as large as mine.（この部屋は私の部屋の2倍の広さです）** の twice は倍率を表す。**Mika is two years older than me.（ミカは私より2歳年上です）** の two years は差を表す。比較の対象が種類全体か具体的な物かを考える。He is taller than any other boy in his class.（彼はクラスのほかのどの男子より背が高いです）では自分自身を除くため other を付ける。
 
 ## 参考資料
 - [British Council English grammar](https://learnenglish.britishcouncil.org/free-resources/grammar)

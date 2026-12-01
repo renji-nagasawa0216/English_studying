@@ -8,7 +8,7 @@
 ## 14.4 読み返す
 主語・動詞・時制・三単現・冠詞・名詞の単複・前置詞・句読点を確かめる。**She go to school yesterday.** は誤文。**She went to school yesterday.（彼女は昨日学校へ行きました）** とする。
 ## 14.5 要約・意見文
-**I think reading is useful because I learn new things.（新しいことを学べるので読書は役立つと思います）**。意見→理由→例の順に組み立てる。読み手が理由を理解できる構造を目指す。
+**I think reading is useful because I learn new things.（新しいことを学べるので読書は役立つと思います）**。意見→理由→例の順に組み立てる。読み手が理由を理解できる構造を目指す。**First of all, we need a plan.（まず第一に、計画が必要です）**、**On the other hand, it costs money.（一方、それにはお金がかかります）** のようなつなぎ表現で、順序や別の観点を明示する。**In addition, we can learn new skills.（さらに、新しい技能を学べます）** は追加、**In conclusion, I support the idea.（結論として、その考えに賛成です）** はまとめに使う。
 
 ## 14.6 読解演習：必要情報を探す
 次の掲示を読み、質問に答える。

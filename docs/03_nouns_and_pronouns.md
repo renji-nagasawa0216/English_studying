@@ -40,7 +40,7 @@
 **Cats are friendly.（猫は人なつこいです）** は種類全般を述べる複数名詞。**Water is important.（水は大切です）** は不可算名詞一般。特定の水なら **The water in this bottle is cold.（この瓶の水は冷たいです）**。固有名詞 Japan は通常冠詞なしだが the United States のような例外もある。
 
 ## 3.9 数量・不定代名詞
-**Some students came early.（何人かの生徒は早く来ました）**、**Some came early.（何人かは早く来ました）**。後者の some は名詞の代わり。**I have two pens. One is blue and the other is red.（ペンが2本あります。一方は青、もう一方は赤です）**。one は可算名詞の代用、the other は特定された二つのうち残りの一つ。**I need another one.（もう一つ必要です）** は追加の一つ。**Both are useful.（両方とも役に立ちます）**、**Everyone is ready.（全員準備できています）**。everyone は単数扱い。**Nobody knows.（誰も知りません）** は nobody 自体が否定を含むため通常さらに don't を加えない。
+**Some students came early.（何人かの生徒は早く来ました）**、**Some came early.（何人かは早く来ました）**。後者の some は名詞の代わり。**I have two pens. One is blue and the other is red.（ペンが2本あります。一方は青、もう一方は赤です）**。one は可算名詞の代用、the other は特定された二つのうち残りの一つ。**I need another one.（もう一つ必要です）** は追加の一つ。**Few came on time.（時間どおりに来た人はほとんどいませんでした）** の few は少数の人を指す。**Much remains to be done.（まだやるべきことがたくさん残っています）** の much は数えられない量を指す。**Both are useful.（両方とも役に立ちます）**、**Everyone is ready.（全員準備できています）**。everyone は単数扱い。**Nobody knows.（誰も知りません）** は nobody 自体が否定を含むため通常さらに don't を加えない。
 
 ## 3.10 確認問題
 1. I saw ___ at the station.（sheを適切な形に）
