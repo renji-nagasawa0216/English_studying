@@ -65,7 +65,7 @@ give などは **She gave a ticket to me.（彼女は切符を私にくれまし
 ## 2.11 原形不定詞の help と補語
 She helped me carry my bag.（彼女は私がかばんを運ぶのを手伝ってくれました）の carry は原形不定詞で、実際に運ぶ人は me。help＋人＋to＋原形も可能である。make＋人＋原形（させる）、let＋人＋原形（させてあげる）と意味を区別する。
 We keep the room clean.（私たちは部屋をきれいに保っています）では room が目的語、clean が補語。She made me happy.（彼女は私を幸せにしました）の happy は形容詞補語で、She made me laugh.（彼女は私を笑わせました）の laugh は原形不定詞。目的語がどの状態になるか、または何をするかを考える。
-She gave him it. のような代名詞二つの順序は方言・文体による違いがある。基本として She gave it to him.（彼女はそれを彼に渡しました）を覚える。
+渡す物が it などの代名詞の場合は、基本として She gave it to him.（彼女はそれを彼に渡しました）を覚える。
 
 ## 参考資料
 - [British Council Clause structure and verb patterns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns)

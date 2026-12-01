@@ -64,7 +64,7 @@
 | Music（音楽） | 6 |
 | Cooking（料理） | 4 |
 例：Twelve students chose sports.（12人がスポーツを選んだ）は事実。I think sports are a good way to make friends.（スポーツは友人を作るよい方法だと思う）は意見で、調査自体が証明したことではない。
-課題：最多の活動を英語で述べ、数字を根拠に比較文を一つ作る。解答例：Sports was the most popular choice.（スポーツが最も人気のある選択肢だった） More students chose sports than reading.（読書よりスポーツを選んだ生徒が多かった）
+課題：最多の活動を英語で述べ、数字を根拠に比較文を一つ作る。解答例：The most popular choice was sports.（スポーツが最も人気のある選択肢だった） More students chose sports than reading.（読書よりスポーツを選んだ生徒が多かった）
 ## 14.11 手紙・メール・ポスターを書く
 宛名、用件、必要情報、結びを意識する。例（友人へのメール）：
 > Hi Alex,
