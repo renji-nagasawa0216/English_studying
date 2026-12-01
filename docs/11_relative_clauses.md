@@ -7,5 +7,32 @@
 人には who/that、物には which/that を使うことが多い。**This is the bag which I lost.（これは私がなくしたかばんです）**。that を使えない構文や、コンマ付きの追加説明などは発展事項として区別する。
 ## 11.4 関係代名詞と疑問詞
 **Who is he?（彼は誰ですか）** の who は質問。**the man who helped me（私を助けた男性）** の who は名詞の説明をつなぐ。同じ形でも役割が異なる。
+
+## 11.5 二つの文から関係節へ
+**I have a friend. He lives in Canada.（私には友人がいます。彼はカナダに住んでいます）** の He は friend を指す。同じ人を一つの名詞句にまとめると **I have a friend who lives in Canada.（カナダに住む友人がいます）**。who は説明を結びつけると同時に関係節の主語になる。
+
+**This is a book. I bought it yesterday.（これは本です。昨日それを買いました）** → **This is a book that I bought yesterday.（これは昨日買った本です）**。it は bought の目的語。that がその役割を担うため、I bought it と代名詞を重ねない。
+
+| 先行詞 | 関係節の中の役割 | 基本形 | 英文（和訳） |
+| --- | --- | --- | --- |
+| 人 | 主語 | who / that | a girl who speaks English（英語を話す少女） |
+| 物 | 主語 | which / that | a train which goes to Tokyo（東京に行く列車） |
+| 人・物 | 目的語 | that（物にはwhichも） | the bag that I bought（私が買ったかばん） |
+
+制限用法は、どの人・物を指すかを説明する。人を先行詞とする目的格のwho/whomも一般英語には存在するが、ここでは要領に明示された基本形を中心にする。whose の関係代名詞用法、非制限用法、関係副詞は体系的には扱わない。
+
+## 11.6 語順と主節の動詞
+**The boy who lives near my house is my friend.（私の家の近くに住む少年は友人です）** には lives と is がある。lives は関係節、is は主節の動詞。主語全体は The boy who lives near my house。関係代名詞の直後に動詞があれば主格の可能性が高く、主語＋動詞が続けば目的格の可能性が高い。文の意味も見て判断する。
+**The students who live near school walk there.（学校の近くに住む生徒たちは歩いて通います）** は students が複数なので関係節も live。
+
+## 11.7 確認問題
+1. I know a woman. She teaches English. をwhoで一文に。
+2. This is a pen. I found it yesterday. をthatで一文に。
+3. The dog which is running is mine.（走っている犬は私のものです）の主節の動詞を答える。
+4. The song that I like is popular.（私が好きな曲は人気です）のthatは主格か目的格か。
+5. The man who lives here is kind. のwhoを省略できるか。
+
+解答: 1. I know a woman who teaches English.（英語を教える女性を知っています） 2. This is a pen that I found yesterday.（これは昨日見つけたペンです） 3. 二つ目の is 4. 目的格 5. 通常できない。
+
 ## 参考資料
 - [British Council Relative clauses](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses)
