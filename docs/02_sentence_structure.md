@@ -36,7 +36,7 @@
 - **I know that you are busy.（あなたが忙しいことを知っています）**：that節が目的語。
 - **I know where she lives.（彼女がどこに住んでいるか知っています）**：疑問詞節が目的語。
 
-SVOOにも長い目的語が入る。間接目的語は物や情報を受け取る相手・受益者など、直接目的語は与える物・伝える内容など。
+SVOOにも長い目的語が入る。間接目的語（O₁）は物や情報を受け取る相手・受益者など、直接目的語（O₂）は与える物・伝える内容など。SVO₁O₂ のように二つの O を区別して書くこともある。
 - **She gave me a ticket.（彼女は私に切符をくれました）**：me が間接目的語、a ticket が直接目的語。
 - **He taught me how to swim.（彼は私に泳ぎ方を教えました）**：how to swim が直接目的語。
 - **She told me that the store was closed.（彼女は店が閉まっていたと私に教えました）**：that節が直接目的語。
@@ -48,7 +48,7 @@ give などは **She gave a ticket to me.（彼女は切符を私にくれまし
 **My teacher made me read the passage.（先生は私にその文章を読ませました）** の read は to のない不定詞（原形不定詞）。me が読む人。**Let me try.（私に試させてください）** では let＋目的語＋原形。**I saw a bird fly away.（鳥が飛び去るのを見ました）** は知覚動詞の用法。動詞によって後ろの形が決まり、すべての動詞で原形にできるわけではない。**I want you to try.（あなたに試してほしいです）** は want＋目的語＋to不定詞（第9章）。
 
 ## 2.9 単文・重文・複文
-- 単文：**I went home.（私は帰宅しました）**。主節が一つ。
+- 単文：**I went home.（私は帰宅しました）**。基本的に独立した節一つからなり、従属節を含まない。
 - 重文：**I went home, and my brother stayed at school.（私は帰宅し、弟は学校に残りました）**。独立した節を対等に結ぶ。
 - 複文：**I went home because I felt sick.（気分が悪かったので帰宅しました）**。主節に理由の従属節が付く。
 
