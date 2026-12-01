@@ -4,7 +4,7 @@
 ## 2.2 目的語と補語
 **I like music.（私は音楽が好きです）** の music は動詞 like の対象で、目的語。**She is happy.（彼女は幸せです）** の happy は主語 She の状態を説明する補語。「何をするか」と「どんな状態か」を区別しよう。補語には名詞もなる：**He is a doctor.（彼は医師です）**。
 ## 2.3 基本的な組み立て
-**Birds fly.（鳥は飛びます）** は主語＋動詞。**I read books.（私は本を読みます）** は主語＋動詞＋目的語。**She is kind.（彼女は親切です）** は主語＋動詞＋補語。**He gave me a pen.（彼は私にペンをくれました）** では me（相手）と a pen（物）が目的語。**We call him Ken.（私たちは彼をケンと呼びます）** では him が目的語、Ken がその説明（目的格補語）。日本の学校英文法ではこれらを第1〜第5文型と整理する。ただしすべての英文が機械的に一つの型に割り当てられるわけではない。
+**Birds fly.（鳥は飛びます）** は主語＋動詞。**I read books.（私は本を読みます）** は主語＋動詞＋目的語。**She is kind.（彼女は親切です）** は主語＋動詞＋補語。**He gave me a pen.（彼は私にペンをくれました）** では me（相手）と a pen（物）が目的語。**We call him Ken.（私たちは彼をケンと呼びます）** では him が目的語、Ken がその説明（目的格補語）。日本の学校英文法では SV、SVC、SVO、SVOO、SVOC の順に第1〜第5文型と整理する。ただしすべての英文が機械的に一つの型に割り当てられるわけではない。
 ## 2.4 修飾語
 **I run in the park.（私は公園で走ります）** の in the park は場所を補足するまとまり。取り除いても **I run.（私は走ります）** と文の骨格が残る。一方 **She is happy.** の happy を消すと **She is.** だけでは元の意味が完成しない。補語と修飾語は区別する。
 ## 2.5 句と節
@@ -36,7 +36,7 @@
 - **I know that you are busy.（あなたが忙しいことを知っています）**：that節が目的語。
 - **I know where she lives.（彼女がどこに住んでいるか知っています）**：疑問詞節が目的語。
 
-SVOOにも長い目的語が入る。間接目的語は伝える相手、直接目的語は伝える物・内容。
+SVOOにも長い目的語が入る。間接目的語は物や情報を受け取る相手・受益者など、直接目的語は与える物・伝える内容など。
 - **She gave me a ticket.（彼女は私に切符をくれました）**：me が間接目的語、a ticket が直接目的語。
 - **He taught me how to swim.（彼は私に泳ぎ方を教えました）**：how to swim が直接目的語。
 - **She told me that the store was closed.（彼女は店が閉まっていたと私に教えました）**：that節が直接目的語。
@@ -61,6 +61,11 @@ give などは **She gave a ticket to me.（彼女は切符を私にくれまし
 4. I stayed home because it was cold.（寒かったので家にいた）は単文・重文・複文のどれか。
 
 解答: 1. good 2. me / a picture 3. watch 4. 複文。
+
+## 2.11 原形不定詞の help と補語
+She helped me carry my bag.（彼女は私がかばんを運ぶのを手伝ってくれました）の carry は原形不定詞で、実際に運ぶ人は me。help＋人＋to＋原形も可能である。make＋人＋原形（させる）、let＋人＋原形（させてあげる）と意味を区別する。
+We keep the room clean.（私たちは部屋をきれいに保っています）では room が目的語、clean が補語。She made me happy.（彼女は私を幸せにしました）の happy は形容詞補語で、She made me laugh.（彼女は私を笑わせました）の laugh は原形不定詞。目的語がどの状態になるか、または何をするかを考える。
+She gave him it. のような代名詞二つの順序は方言・文体による違いがある。基本として She gave it to him.（彼女はそれを彼に渡しました）を覚える。
 
 ## 参考資料
 - [British Council Clause structure and verb patterns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns)

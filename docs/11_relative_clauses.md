@@ -2,7 +2,7 @@
 ## 11.1 名詞を詳しく説明する
 **I know the girl who plays the piano.（私はピアノを弾く少女を知っています）**。who plays the piano は直前の girl を説明する関係節。説明される名詞を先行詞と呼ぶ。日本語では説明を前に置くが、英語では後ろから説明する。
 ## 11.2 主格と目的格
-**The boy who lives here is my friend.（ここに住む少年は私の友人です）** の who は関係節の主語。**The book that I bought is interesting.（私が買った本は面白いです）** の that は bought の目的語で、会話では省略できることがある：**The book I bought is interesting.**。主格 who を安易に省略しない。
+**The boy who lives here is my friend.（ここに住む少年は私の友人です）** の who は関係節の主語。**The book that I bought is interesting.（私が買った本は面白いです）** の that は bought の目的語で、制限用法では書き言葉でも話し言葉でも省略できることがある：**The book I bought is interesting.**。主格 who を安易に省略しない。
 ## 11.3 人と物
 人には who/that、物には which/that を使うことが多い。**This is the bag which I lost.（これは私がなくしたかばんです）**。that を使えない構文や、コンマ付きの追加説明などは発展事項として区別する。
 ## 11.4 関係代名詞と疑問詞
@@ -33,6 +33,10 @@
 5. The man who lives here is kind. のwhoを省略できるか。
 
 解答: 1. I know a woman who teaches English.（英語を教える女性を知っています） 2. This is a pen that I found yesterday.（これは昨日見つけたペンです） 3. 二つ目の is 4. 目的格 5. 通常できない。
+
+## 11.8 関係代名詞の省略と接触節
+The cake my mother made was delicious.（母が作ったケーキはおいしかったです）の my mother made は cake を説明する節で、目的格関係代名詞 that/which が省略されている。教科書では、このような節を接触節と呼ぶ場合がある。made の目的語に当たる部分が欠けており、主語 my mother は残っている。
+The cake that my mother made was delicious.（母が作ったケーキはおいしかったです）と書き換えて意味を確かめる。主格の関係代名詞を省略するのとは異なる。
 
 ## 参考資料
 - [British Council Relative clauses](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses)

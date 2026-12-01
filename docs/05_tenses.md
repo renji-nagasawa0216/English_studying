@@ -10,7 +10,7 @@
 ## 5.5 現在完了進行形
 **I have been studying for two hours.（私は2時間ずっと勉強しています）** は have/has been＋-ing で、過去から現在へ続く活動の進行を強調する。状態動詞には通常現在完了の方が自然：**I have known her for years.（私は何年も彼女を知っています）**。
 ## 5.6 時間軸
-過去形：過去の一点に注目。現在完了：過去と現在のつながりに注目。現在完了進行形：現在まで続く活動の経過に注目。否定は **I haven't finished.（私はまだ終えていません）**、疑問は **Have you finished?（もう終えましたか）**。
+過去形：現在から切り離された過去の出来事・状態に注目。現在完了：過去と現在のつながりに注目。現在完了進行形：現在まで続く活動の経過に注目。否定は **I haven't finished.（私はまだ終えていません）**、疑問は **Have you finished?（もう終えましたか）**。
 
 ## 5.7 動詞の形を作る
 規則動詞の過去形・過去分詞は多くが -ed。live → lived（住む）、study → studied（勉強する）、stop → stopped（止まる）。短い強勢のある母音＋子音で終わる一部の語では子音字を重ねる。不規則動詞は三つの形を別に覚える。
@@ -51,6 +51,10 @@ read は綴りが同じでも原形 /riːd/、過去形・過去分詞 /red/ と
 5. I have finished it yesterday. を過去形の自然な文に。
 
 解答: 1. visited（先週の日曜日におばを訪ねました） 2. was watching（私が着いたとき彼はテレビを見ていました） 3. has lived（彼女は5年間ここに住んでいます） 4. I have been running for two hours. 5. I finished it yesterday.（昨日それを終えました）。
+
+## 5.13 現在形と進行形の使い分け
+The earth goes around the sun.（地球は太陽の周りを回ります）は一般的な事実、I like this song.（私はこの曲が好きです）は現在の状態を述べる。現在形は習慣だけではない。
+I play tennis on Sundays.（日曜にはテニスをします）と I am playing tennis now.（今テニスをしています）を比べる。進行形は be を省けない。I am not playing tennis.（私はテニスをしていません）、Are you playing tennis?（あなたはテニスをしていますか）では be の位置が変わる。過去形の否定・疑問は did、過去進行形は was/were を使う。
 
 ## 参考資料
 - [British Council Past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple)

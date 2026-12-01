@@ -6,7 +6,7 @@
 ## 3.3 数えられない名詞
 **water**（水）、**information**（情報）などは一般に数えられない名詞として扱い、**a water** や **two informations** は基本学習の通常の意味では使わない。量を数えるなら **a glass of water**（コップ1杯の水）、**two pieces of information**（2件の情報）。飲み物の注文で **two waters**（水を2杯）と言う場合など、文脈で可算化することもある。
 ## 3.4 代名詞
-繰り返しを避ける語が代名詞。**Ken is a student. He is kind.（ケンは生徒です。彼は親切です）**。主格 I/you/he/she/it/we/they、目的格 me/you/him/her/it/us/them、所有を表す my/your/his/her/its/our/their、所有代名詞 mine/yours/his/hers/ours/theirs を使い分ける。**This is my bag.（これは私のかばんです）** と **This bag is mine.（このかばんは私のものです）** を比較しよう。
+人や物を指したり、名詞句の代わりとして働いたりする語が代名詞。繰り返しを避ける働きもある。**Ken is a student. He is kind.（ケンは生徒です。彼は親切です）**。主格 I/you/he/she/it/we/they、目的格 me/you/him/her/it/us/them、所有を表す my/your/his/her/its/our/their、所有代名詞 mine/yours/his/hers/ours/theirs を使い分ける。**This is my bag.（これは私のかばんです）** と **This bag is mine.（このかばんは私のものです）** を比較しよう。
 ## 3.5 再帰代名詞と指示語
 **I made it myself.（私はそれを自分で作りました）** の myself は「自分で」を強調。**She hurt herself.（彼女はけがをしました）** では動作の対象が自分。**this/that/these/those** は近い・遠い、単数・複数を区別する。
 ## まとめと確認

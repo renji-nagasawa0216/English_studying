@@ -35,12 +35,16 @@ if節で過去形を用いるのは、ここでは過去時刻ではなく現実
 
 ## 12.8 確認問題
 1. Where does Emi live? を I know に続ける。
-2. 「会えてうれしいです」をglad thatを使って表す。
+2. 「来てくれてうれしいです」をglad thatを使って表す。
 3. 「もし明日雨なら家にいます」を通常の条件で表す。
 4. 「もし私が鳥なら飛べるのに」を仮定法で表す。
 5. 「彼は私に駅がどこにあるか教えてくれた」をtold meで表す。
 
 解答例: 1. I know where Emi lives.（エミがどこに住んでいるか知っています） 2. I'm glad that you came. 3. If it rains tomorrow, I will stay home. 4. If I were a bird, I could fly. 5. He told me where the station was.
+
+## 12.9 間接疑問と名詞を修飾する節の違い
+I know what you bought.（あなたが何を買ったか知っています）の what you bought は know の内容を表す。She told me what she bought.（彼女は何を買ったか私に教えました）は SVOO。the book you bought（あなたが買った本）の you bought は直前の book を修飾する。疑問詞節には「何を・どこに」などの内容があり、名詞を説明する関係節には先行詞がある。
+I don't know what to buy.（何を買えばよいか分かりません）は疑問詞＋to不定詞で、I don't know what he bought.（彼が何を買ったか分かりません）のような主語＋動詞の節とは形が違う。
 
 ## 参考資料
 - [文部科学省 中学校学習指導要領解説](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf)

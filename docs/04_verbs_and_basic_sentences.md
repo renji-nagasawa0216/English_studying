@@ -50,5 +50,10 @@ I と you 以外の単数（he/she/it、Ken、my motherなど）を三人称単�
 
 解答: 1. My brother studies math every day.（弟は毎日数学を勉強します） 2. Does my brother study math every day?（弟は毎日数学を勉強しますか） 3. She isn't at home.（彼女は家にいません） 4. are（机の上に本が2冊あります） 5. Don't be late.
 
+## 4.11 人称・短縮・現在の状態
+人称は話し手（1人称）、聞き手（2人称）、それ以外（3人称）を区別する。we は1人称複数、you は2人称単数・複数、they は3人称複数。三単現は「3人称・単数・現在」の三条件がそろうときだけ適用される。名詞句が長くても中心の名詞を見て判断する。
+My two friends like music.（私の友人2人は音楽が好きです）では friends が複数、My friend from Canada likes music.（カナダ出身の友人は音楽が好きです）では friend が単数。
+短縮形 I'm = I am、you're = you are、he's = he is（文脈により he has）、aren't = are not、isn't = is not、wasn't = was not、weren't = were not。所有の 's との区別は3章。短縮形は会話やくだけた文でよく使う。
+
 ## 参考資料
 - [British Council Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple)

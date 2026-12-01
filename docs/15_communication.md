@@ -67,5 +67,24 @@ B: Because we can reduce waste.（ごみを減らせるからです）
 
 評価の観点：相手に内容が伝わるか、質問や応答が場面に合うか、発表がまとまっているか、理由を示せるか、発音・語順が明瞭か。音声実践はAnkiの暗記だけでは代替できない。
 
+## 15.9 電話・食事・道案内・病院
+| 場面 | 英語 | 日本語 |
+| --- | --- | --- |
+| 電話 | Hello. This is Mina. May I speak to Alex? | こんにちは、ミナです。アレックスさんと話せますか。 |
+| 電話 | Could you leave a message? | 伝言を残していただけますか。 |
+| 食事 | I'd like a sandwich, please. | サンドイッチをお願いします。 |
+| 食事 | Anything else? — No, thank you. | ほかには？ — いいえ、結構です。 |
+| 道案内 | Could you tell me how to get to the station? | 駅への行き方を教えていただけますか。 |
+| 乗り換え | Take the Green Line and change trains at East Station. | グリーン線に乗り、東駅で乗り換えてください。 |
+| 病院 | What's wrong? — I have a headache. | どうしましたか。— 頭痛がします。 |
+| 助言 | Why don't you take a break? | 休憩したらどうですか。 |
+| 申し出 | Shall I carry your bag? | かばんを運びましょうか。 |
+| 反対 | I see your point, but I think differently. | 言いたいことは分かりますが、私は別の考えです。 |
+
+英語が分からない単語は、知っている語で説明する。umbrella が思い出せない場合 It's something you use when it rains.（雨のときに使うものです）と言い換えられる。相手の返答を確認し、必要なら聞き返す。
+## 15.10 議論・資料を使った発表
+第14章の調査表を使って、事実、意見、理由を一つずつ英語で伝える。例：Twelve students chose sports. I think we should have a sports event because many students like sports.（12人がスポーツを選びました。多くの生徒がスポーツを好きなので、スポーツ行事を開催すべきだと思います。）
+聞き手は What kind of event do you want?（どんな行事がよいですか）などと質問する。発表者はメモや図表を見ながら、相手が分かるように答える。異なる意見には I understand, but ...（分かりますが…）と理由を添える。
+
 ## 参考資料
 - [British Council LearnEnglish](https://learnenglish.britishcouncil.org/)

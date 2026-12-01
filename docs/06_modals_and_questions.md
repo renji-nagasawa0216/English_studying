@@ -52,5 +52,9 @@ Who called you? は who 自身が主語なので、通常の疑問文のよう�
 
 解答: 1. She can play the piano.（彼女はピアノを弾けます） 2. You don't have to enter. 3. Whose umbrella is this? 4. Who broke this window? 5. Twice a week.
 
+## 6.9 時刻・種類・数量を詳しく尋ねる
+What time do you get up?（何時に起きますか）と When do you get up?（いつ起きますか）の違いは尋ねる情報の具体性。What sport do you like?（何のスポーツが好きですか）のように what＋名詞で種類を尋ねる。Which color do you want, red or blue?（赤と青のどちらの色が欲しいですか）は選択肢が意識されている。
+How much is this T-shirt?（このTシャツはいくらですか）は価格を尋ねる。How tall are you?（身長はどれくらいですか）、How high is the mountain?（山の高さはどのくらいですか）のように how＋形容詞で程度を尋ねられる。
+
 ## 参考資料
 - [British Council LearnEnglish](https://learnenglish.britishcouncil.org/)

@@ -56,6 +56,17 @@ IPAの一覧を丸暗記することより、音を聞いて区別し、発音�
 3. アナウンスから必要な情報を得る際に意識するものは何か。
 解答: 1. /z/ 2. /ɪd/ 3. 目的に応じて時刻、場所などの必要な情報を拾う。
 
+## 13.10 綴りと音の対応
+二文字で一つの音を表す組み合わせがある。sh は ship（船）の /ʃ/、ch は chair（椅子）の /tʃ/、th は think（考える）の /θ/ や this（これ）の /ð/、ph は phone（電話）の /f/ が代表例。例外は辞書で確認する。
+母音字が文字の名前に近い音で読まれる場合もある。cap /kæp/（帽子）と cape /keɪp/（岬）、kit /kɪt/（道具一式）と kite /kaɪt/（たこ）、not /nɒt/（〜ない；英の一例）と note /nəʊt/（メモ；英の一例）。語末 e が母音の読みを変える典型例だが、have など例外がある。oo は food（食べ物）と book（本）で違う音を表す。
+文字の高さ：b, d, h, l などは上に伸び、g, p, q, y などは基準線より下に伸びる部分がある。文字の形、単語間の空白、語の最初と最後の音を確認しながら書く。
+## 13.11 聞き取り演習：天気と放送
+台本を見ず、知りたい情報を先に決めてから聞く。
+**Tomorrow will be sunny in North City, but it will rain in South City. The high in North City will be twenty degrees. Take an umbrella if you go to South City.**（明日ノース市は晴れますが、サウス市は雨です。ノース市の最高気温は20度です。サウス市へ行くなら傘を持っていってください。）
+質問：どこで傘が必要か。ノース市の最高気温は何度か。答え：サウス市、20度。
+**The Blue Lake Museum is open from nine to four. Students can enter for three dollars. It is closed on Mondays.**（ブルーレイク博物館は9時から4時まで開館します。生徒は3ドルで入館できます。月曜日は休館です。）
+質問：生徒料金と休館日は？ 答え：3ドル、月曜。
+
 ## 参考資料
 - [Cambridge Dictionary](https://dictionary.cambridge.org/)
 - [British Council LearnEnglish](https://learnenglish.britishcouncil.org/)

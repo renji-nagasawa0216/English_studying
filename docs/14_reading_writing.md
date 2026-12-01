@@ -1,6 +1,6 @@
 # 第14章 読解と英作文
 ## 14.1 読むときの順序
-まず段落の主題を予想し、主語と動詞を見つけ、修飾部分や接続詞を確かめる。**The boy who lives next door plays soccer.（隣に住む少年はサッカーをします）** の中心は The boy plays soccer で、who lives next door は補足。知らない単語があっても全体の筋を先に追う。
+まず段落の主題を予想し、主語と動詞を見つけ、修飾部分や接続詞を確かめる。**The boy who lives next door plays soccer.（隣に住む少年はサッカーをします）** の中心は The boy plays soccer で、who lives next door はどの少年かを特定する後置修飾。知らない単語があっても全体の筋を先に追う。
 ## 14.2 指示語と文脈
 **I bought a bike. It is blue.（私は自転車を買いました。それは青いです）** の It は bike を指す。代名詞が何を指すかを確認することで誤読が減る。however（しかし）や therefore（したがって）のようなつなぎ言葉は文の関係を示す。
 ## 14.3 書くための組み立て
@@ -25,7 +25,7 @@
 解答：体育館、11時、5月7日まで。
 
 ## 14.7 読解演習：説明文の概要と要点
-**Our school started a new lunch project last month. Many students used to leave food on their plates. We wanted to reduce food waste, so we asked students to take only what they could eat. After four weeks, we found that less food was thrown away. We still have problems to solve, but we learned that everyone can help.**
+**Our school started a new lunch project last month. Many students used to leave food on their plates. We wanted to reduce food waste, so we asked students to take only the food they could eat. After four weeks, we found that less food was thrown away. We still have problems to solve, but we learned that everyone can help.**
 
 和訳：私たちの学校は先月、新しい給食の取り組みを始めました。多くの生徒が以前は皿に食べ物を残していました。食品ロスを減らしたかったので、食べられる量だけ取るよう生徒に頼みました。4週間後、捨てられる食べ物が減ったことが分かりました。まだ解決すべき問題がありますが、誰もが協力できると学びました。
 
@@ -50,6 +50,32 @@
 解答例：**I think reducing food waste is important. We can save food and money. I will try to eat everything on my plate. Small actions can help our school.（食品ロスを減らすことは大切だと思います。食べ物とお金を節約できます。皿の食べ物を全部食べるようにします。小さな行動が学校の役に立ちます）**。
 
 評価の観点：内容が課題に合うか、時制・語順・主語と動詞が合うか、文が互いにつながるか、理由が明確か、読み手に伝わるか。解答例と異なっても、意味と文法が適切なら正解となり得る。
+
+## 14.9 物語を読む
+**Mina was waiting at the station. She saw an old woman carrying a heavy bag. Mina was afraid that she would miss her train, but she decided to help the woman. When she returned, the train was gone. The woman thanked Mina and told her that the next train would come in ten minutes. Mina smiled.**
+（ミナは駅で待っていました。重いかばんを持つ高齢の女性を見かけました。列車に乗り遅れることを心配しましたが、女性を手伝うことに決めました。戻ったとき列車は行ってしまっていました。女性はミナに感謝し、次の列車は10分後に来ると伝えました。ミナは笑顔になりました。）
+質問：ミナは何を心配したか。どう行動したか。最後の心情を表す根拠はどの文か。答え：乗り遅れること、女性を手伝った、Mina smiled.（笑顔になったという描写）。心情の推測は本文の根拠と区別する。
+## 14.10 図表から事実と意見を区別する
+架空のクラス調査（30人、1人1回答）。
+| Favorite activity（好きな活動） | Students（人数） |
+| --- | ---: |
+| Reading（読書） | 8 |
+| Sports（スポーツ） | 12 |
+| Music（音楽） | 6 |
+| Cooking（料理） | 4 |
+例：Twelve students chose sports.（12人がスポーツを選んだ）は事実。I think sports are a good way to make friends.（スポーツは友人を作るよい方法だと思う）は意見で、調査自体が証明したことではない。
+課題：最多の活動を英語で述べ、数字を根拠に比較文を一つ作る。解答例：Sports was the most popular choice.（スポーツが最も人気のある選択肢だった） More students chose sports than reading.（読書よりスポーツを選んだ生徒が多かった）
+## 14.11 手紙・メール・ポスターを書く
+宛名、用件、必要情報、結びを意識する。例（友人へのメール）：
+> Hi Alex,
+>
+> Thank you for your message. I can meet you on Saturday. Let's meet at the station at ten. Please tell me if you need to change the time.
+>
+> See you,
+> Mina
+
+和訳：アレックス、メッセージありがとう。土曜日に会えます。10時に駅で会いましょう。時間の変更が必要なら教えてね。またね、ミナ。
+手紙なら Dear Alex,（アレックスへ）で始めることもある。用件を知らせる件名、イベントの日時や場所、読み手に必要な行動を省かない。ポスターでは見出しと重要な情報を先に置く。自分の町の行事を紹介する3文を書き、日時・場所・参加方法を確認する。
 
 ## 参考資料
 - [文部科学省 中学校学習指導要領解説](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf)

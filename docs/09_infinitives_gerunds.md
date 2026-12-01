@@ -24,7 +24,7 @@ to の直後が動詞の原形ならto不定詞の可能性、名詞なら前置
 **It is easy to use this app.（このアプリを使うことは簡単です）** の It は後ろの長い不定詞を先取りする形式主語。**It is difficult for me to read this book.（私にとってこの本を読むのは難しいです）**。for me は read する人を示す。直訳して It を「それ」としなくてよい。
 
 ## 9.7 人＋to不定詞、疑問詞＋to不定詞
-**My mother told me to clean my room.（母は私に部屋を掃除するよう言いました）**、**I want you to come with me.（私と一緒に来てほしいです）**。want と tell は目的語の後ろに to不定詞を置く。**She asked me not to use my phone.（彼女は私に携帯電話を使わないよう頼みました）** では not が to の前。
+**My mother told me to clean my room.（母は私に部屋を掃除するよう言いました）**、**I want you to come with me.（私と一緒に来てほしいです）**。人に何かをしてほしい／するよう伝える場合、want と tell は人を表す目的語の後ろに to不定詞を置く。**She asked me not to use my phone.（彼女は私に携帯電話を使わないよう頼みました）** では not が to の前。
 **I know where to go.（どこへ行けばよいか分かります）**、**Please show me how to use this machine.（この機械の使い方を教えてください）**。how to do は「どうやってするか」、what to do は「何をするか」。SVO・SVOOの目的語にできる（第2章）。
 
 ## 9.8 原形不定詞と動名詞の見分け
