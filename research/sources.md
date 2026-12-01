@@ -13,7 +13,7 @@
 | O1 | [Oxford Learner's Dictionaries: Oxford 3000/5000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000) | 検索抽出のリストのレベル・目的。直接取得は403 | 語彙難度を考える参考。Oxfordの語彙表を転載しない |
 | V1 | [CEFR-J Wordlist 1.6 配布元](https://cefr-j.org/download.html) | 配布ページの作成方法・レベル・利用条件の本文 | A1は小学校〜中1程度、A2は中2〜高1程度という参考区分。現行の学年別公式語彙リストではない |
 | V2 | [Open Language Profiles CEFR-J 1.5 CSV](https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/cefrj-vocabulary-profile-1.5.csv) | GitHubからREADMEとCSV全7800行（見出し行を含む）を取得。A1 1164行、A2 1411行 | 語彙選定の候補。バージョン1.6とは異なる。行数は見出し語数ではない |
-| V3 | [EJDict-hand](https://github.com/kujirahand/EJDict) | GitHub配布版README、src/a.txt・b.txtの先頭行、データ構成を確認 | 公開元がCC0・パブリックドメインと明示する英和辞書。意味の補助資料。機械的な訳の採用は不可 |
+| V3 | [EJDict-hand](https://github.com/kujirahand/EJDict) | GitHub配布版README、src/a.txt〜z.txtの26ファイルを取得し全2427見出し語と照合 | 公開元がCC0・パブリックドメインと明示する英和辞書。意味の補助資料。機械的な訳の採用は不可 |
 
 ## 語彙に関する判断
 M2の印刷頁34・137によると、小学校600〜700語程度に対し中学校では新語1600〜1800語程度を加える。1600は新規指導語の下限、1800は目安であり上限ではない。全語を発信できることが一律の要件ではない。合計の目安は2200〜2500語。品詞別カード、語形変化、熟語を単純加算して見出し語数としない。
@@ -26,9 +26,9 @@ The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of For
 EJDict-hand: kujirahand/EJDict（https://github.com/kujirahand/EJDict）、配布元表記 CC0 / Public Domain。
 
 ## 残課題
-- M1/M2の関連節の詳細解説をさらに精査する。公開年間指導計画6冊は実質的な計画頁を確認済み。検定教科書本文との完全照合は未実施。
+- M2の詳細解説（印刷頁36〜51を含む関連箇所）を追加確認済み。公開年間指導計画6冊は実質的な計画頁を確認済み。検定教科書本文との完全照合は未実施。
 - すべての文法説明・用法について必要に応じB1/C1/O1の個別項目で確認。
-- 語彙候補からの適切な選定・和訳・品詞・曖昧性の全件レビュー。
+- 語彙全件の自己レビューは実施済み。独立専門家による全語義の判定、学習者による検証は未実施。
 
 ## 追加調査（2026-12-01）
 
@@ -39,3 +39,9 @@ EJDict-hand: kujirahand/EJDict（https://github.com/kujirahand/EJDict）、配�
 ## 公開計画の確認資料
 - 東京書籍 NEW HORIZON 令和7年度 略案：[1年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_1.pdf?20240725=)、[2年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_2.pdf?20240725=)、[3年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_3.pdf?20240725=)。各学年の計画頁を目視確認。
 - British Council個別ページ：[文構造](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns)、[現在形](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple)、[過去形](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple)、[関係代名詞](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses)。直接取得・本文確認済み。例文は本教材用に作成。
+
+## 固定版の追加照合
+対象: `c6a92c82879cb14f7408ab2ff17c0c7e1d68ec2a`（教材本体）。
+- EJDict-handの26ファイルを使い、見出し語2427語の存在と日本語訳の文字列上の対応を補助的に検査。1907語に訳語の表層的対応、34語は辞書側に見出し語なし、486語は表層対応なし。後二者は固有名詞・表記差・同義訳なども含み、誤訳件数ではない。辞書との文字列一致を正しさの証明にはせず、カードの意味・品詞を自己レビューした。
+- CEFR-J 1.5との品詞優先・次いで見出し語最低レベル照合：基礎700語（A1 621、A2 45、B1 5、未収録29）、追加1727語（A1 358、A2 1162、B1 157、B2 23、未収録27）。公式の小中学年別指定ではない。B1/B2や未収録語も中学の題材・生活語彙・固有名詞などを考慮した候補であり、一律に中学必修とはみなさない。
+- British Councilの現在形・過去形・関係代名詞を再取得。文構造ページは以前に本文を確認したが今回の再取得はエラー。Cambridge・Oxfordの直接取得403は解消していない。
