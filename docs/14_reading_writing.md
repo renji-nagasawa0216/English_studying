@@ -78,7 +78,7 @@
 手紙なら Dear Alex,（アレックスへ）で始めることもある。用件を知らせる件名、イベントの日時や場所、読み手に必要な行動を省かない。ポスターでは見出しと重要な情報を先に置く。自分の町の行事を紹介する3文を書き、日時・場所・参加方法を確認する。
 
 ## 14.12 音読と要約
-14.7の説明文を黙読して、課題・行動・結果に印を付ける。次に、意味の切れ目を意識して音読する。We wanted to reduce food waste / so we asked students / to take only the food they could eat.（食品ロスを減らしたかったので、生徒たちに食べられる分だけ取るよう頼みました）。最後に英語で概要を2文にする。例：The school tried to reduce food waste.（学校は食品ロスを減らそうとしました） Students took less food, and less food was thrown away.（生徒が取る食べ物を減らし、廃棄も減りました）。要約と自分の感想は区別する。
+14.7の説明文を黙読して、課題・行動・結果に印を付ける。次に、意味の切れ目を意識して音読する。We wanted to reduce food waste / so we asked students / to take only the food they could eat.（食品ロスを減らしたかったので、生徒たちに食べられる分だけ取るよう頼みました）。最後に英語で概要を2文にする。例：The school asked students to take only the food they could eat.（学校は生徒に食べられる分だけ取るよう頼みました） Less food was thrown away.（捨てられる食べ物が減りました）。要約と自分の感想は区別する。
 
 ## 参考資料
 - [文部科学省 中学校学習指導要領解説](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf)
