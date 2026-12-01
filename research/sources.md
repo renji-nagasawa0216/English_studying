@@ -3,14 +3,14 @@
 
 | ID | 資料 | 今回確認した範囲 | 用途と限界 |
 | --- | --- | --- | --- |
-| M1 | [中学校学習指導要領（平成29年告示）](https://www.mext.go.jp/content/1413522_002.pdf) | 外国語の検索抽出部分。全文通読ではない | 制度上の基準。外国語は第2章第9節 |
-| M2 | [中学校学習指導要領解説 外国語編](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf) | 第2章第2節の音声・語彙の抽出箇所、印刷頁34・119・120・137のページ画像、137・138頁の言語材料・活動一覧のテキスト | 文・文構造・文法・音声・符号・語彙の監査の一次資料。153ページ全文を通読したわけではない |
+| M1 | [中学校学習指導要領（平成29年告示）](https://www.mext.go.jp/content/1413522_002.pdf) | 外国語の本文抽出および印刷頁146〜147の画像。言語材料の列挙を確認。全編の通読ではない | 制度上の基準。外国語は第2章第9節 |
+| M2 | [中学校学習指導要領解説 外国語編](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf) | 第2章第2節の音声・語彙の抽出箇所、印刷頁33・34・119・120・137・138の画像、言語材料・活動一覧の本文 | 文・文構造・文法・音声・符号・語彙の監査の一次資料。153ページ全文を通読したわけではない |
 | M3 | [現行学習指導要領の案内](https://www.mext.go.jp/a_menu/shotou/new-cs/1384661.htm) | 資料案内の検索抽出 | 現行資料への入口 |
 | T1 | [東京書籍 NEW HORIZON 令和7年度用](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/) | 紹介ページの本文、小中接続・読解・発信活動の説明 | 教科書の構成方針の参考。教科書本文は未確認 |
-| T2 | [東京書籍 年間指導計画作成資料](https://ten.tokyo-shoseki.co.jp/text/chu/list/keikaku/) | 公開資料一覧ページを取得 | 全学年の英語計画ファイル本体の突合は未完了 |
-| B1 | [British Council Grammar](https://learnenglish.britishcouncil.org/free-resources/grammar) | 検索で抽出されたA1〜A2/B1〜B2構成、文法学習ページの説明 | 英文法の一般的な用法の参照。個別項目すべての本文検証は未完了 |
-| C1 | [Cambridge English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/) | 検索抽出の資料概要 | 用法・例外の辞書的な確認先。網羅性の根拠にはしない |
-| O1 | [Oxford Learner's Dictionaries: Oxford 3000/5000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000) | 検索抽出のリストのレベル・目的 | 語彙難度を考える参考。Oxfordの語彙表を転載しない |
+| T2 | [東京書籍 年間指導計画作成資料](https://ten.tokyo-shoseki.co.jp/text/chu/list/keikaku/) | 公開資料一覧・令和7年度1〜3年の略案各4頁を取得。各学年の実質的な計画頁を画像で確認 | 学年別文法・場面・活動の照合。検定教科書本文は未確認 |
+| B1 | [British Council Grammar](https://learnenglish.britishcouncil.org/free-resources/grammar) | A1〜A2/B1〜B2構成、文構造・現在形・過去形・関係代名詞の個別説明ページの本文 | 英文法の一般的な用法の参照。個別項目すべての本文検証は未完了 |
+| C1 | [Cambridge English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/) | 検索抽出の資料概要。直接取得は403 | 用法・例外の辞書的な確認先。網羅性の根拠にはしない |
+| O1 | [Oxford Learner's Dictionaries: Oxford 3000/5000](https://www.oxfordlearnersdictionaries.com/about/wordlists/oxford3000-5000) | 検索抽出のリストのレベル・目的。直接取得は403 | 語彙難度を考える参考。Oxfordの語彙表を転載しない |
 | V1 | [CEFR-J Wordlist 1.6 配布元](https://cefr-j.org/download.html) | 配布ページの作成方法・レベル・利用条件の本文 | A1は小学校〜中1程度、A2は中2〜高1程度という参考区分。現行の学年別公式語彙リストではない |
 | V2 | [Open Language Profiles CEFR-J 1.5 CSV](https://github.com/openlanguageprofiles/olp-en-cefrj/blob/master/cefrj-vocabulary-profile-1.5.csv) | GitHubからREADMEとCSV全7800行（見出し行を含む）を取得。A1 1164行、A2 1411行 | 語彙選定の候補。バージョン1.6とは異なる。行数は見出し語数ではない |
 | V3 | [EJDict-hand](https://github.com/kujirahand/EJDict) | GitHub配布版README、src/a.txt・b.txtの先頭行、データ構成を確認 | 公開元がCC0・パブリックドメインと明示する英和辞書。意味の補助資料。機械的な訳の採用は不可 |
@@ -26,12 +26,16 @@ The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of For
 EJDict-hand: kujirahand/EJDict（https://github.com/kujirahand/EJDict）、配布元表記 CC0 / Public Domain。
 
 ## 残課題
-- M1/M2の関連節の全文確認、複数の検定教科書の公開年間指導計画の本文突合。
+- M1/M2の関連節の詳細解説をさらに精査する。公開年間指導計画6冊は実質的な計画頁を確認済み。検定教科書本文との完全照合は未実施。
 - すべての文法説明・用法について必要に応じB1/C1/O1の個別項目で確認。
 - 語彙候補からの適切な選定・和訳・品詞・曖昧性の全件レビュー。
 
 ## 追加調査（2026-12-01）
 
 - [開隆堂：令和7年度版中学校教科書年間指導計画作成資料](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/index.htm)
-- [Sunshine 1年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_1.pdf)、[2年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_2.pdf)、[3年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_3.pdf)：各4頁。公開PDFを取得し、抽出本文と1年p.3、2年p.3、3年p.2のページ画像を部分確認。全単元の照合は未完了。
-- CEFR-J 1.5のA1/A2を参考に日本語の意味を自作。補充113見出し語は生活・学校・社会的話題の読解に役立つ語を選び、一部B1/B2相当も含む。特定の検定教科書の完全な語彙再現ではない。品詞・同義語・綴りの最終精査は未完了。
+- [Sunshine 1年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_1.pdf)、[2年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_2.pdf)、[3年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_3.pdf)：各4頁。全12頁の画像と抽出本文を確認し、主要文法・場面・活動を教材に対応付けた。検定教科書本文の全例文・全語彙を照合したわけではない。
+- CEFR-J 1.5のA1/A2を参考に日本語の意味を自作。補充113見出し語は生活・学校・社会的話題の読解に役立つ語を選び、一部B1/B2相当も含む。特定の検定教科書の完全な語彙再現ではない。既存2319語の和訳・品詞・出題形式を一巡確認し、国名、数詞、学校生活・社会的話題の不足語彙を補充した。独立した辞書照合全件・再レビューは未完了。
+
+## 公開計画の確認資料
+- 東京書籍 NEW HORIZON 令和7年度 略案：[1年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_1.pdf?20240725=)、[2年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_2.pdf?20240725=)、[3年](https://ten.tokyo-shoseki.co.jp/text/chu/eigo/download/documents/R7eigo_ryakuan_3.pdf?20240725=)。各学年の計画頁を目視確認。
+- British Council個別ページ：[文構造](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns)、[現在形](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple)、[過去形](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple)、[関係代名詞](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/relative-pronouns-relative-clauses)。直接取得・本文確認済み。例文は本教材用に作成。
