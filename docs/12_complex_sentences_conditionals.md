@@ -40,7 +40,7 @@ if節で過去形を用いるのは、ここでは過去時刻ではなく現実
 4. 「もし私が鳥なら飛べるのに」を仮定法で表す。
 5. 「彼は私に駅がどこにあるか教えてくれた」をtold meで表す。
 
-解答例: 1. I know where Emi lives.（エミがどこに住んでいるか知っています） 2. I'm glad that I can see you. 3. If it rains tomorrow, I will stay home. 4. If I were a bird, I could fly. 5. He told me where the station was.
+解答例: 1. I know where Emi lives.（エミがどこに住んでいるか知っています） 2. I'm glad that you came. 3. If it rains tomorrow, I will stay home. 4. If I were a bird, I could fly. 5. He told me where the station was.
 
 ## 参考資料
 - [文部科学省 中学校学習指導要領解説](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf)
