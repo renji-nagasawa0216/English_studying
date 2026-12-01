@@ -11,5 +11,45 @@
 **I made it myself.（私はそれを自分で作りました）** の myself は「自分で」を強調。**She hurt herself.（彼女はけがをしました）** では動作の対象が自分。**this/that/these/those** は近い・遠い、単数・複数を区別する。
 ## まとめと確認
 数・特定性・文中の役割を意識する。**I know her.（私は彼女を知っています）** の her は目的格。
+
+## 3.6 複数形・所有格の作り方
+| 形 | 例 | 基本 |
+| --- | --- | --- |
+| -s | book → books（本） | 多くの可算名詞 |
+| -es | box → boxes（箱） | s, sh, ch, x等で終わる語 |
+| -ies | city → cities（都市） | 子音字＋yで終わる語 |
+| 不規則 | man → men（男性）、foot → feet（足） | 個別に覚える |
+| 同形 | sheep → sheep（羊） | 単複同じ語もある |
+
+**Mika's pencil（ミカの鉛筆）** の 's は所有。複数の -s で終わる場合は **the students' bags（生徒たちのかばん）**。所有限定詞と冠詞を重ねて **a my pen** とは言わず、**my pen（私のペン）** とする。
+
+## 3.7 人称代名詞の一覧
+| 主格 | 目的格 | 所有限定詞（所有格） | 所有代名詞 | 再帰代名詞 |
+| --- | --- | --- | --- | --- |
+| I | me | my | mine | myself |
+| you | you | your | yours | yourself / yourselves |
+| he | him | his | his | himself |
+| she | her | her | hers | herself |
+| it | it | its | — | itself |
+| we | us | our | ours | ourselves |
+| they | them | their | theirs | themselves |
+
+主格は主語、目的格は動詞や前置詞の目的語。**This gift is for him.（この贈り物は彼のためです）**。所有限定詞は名詞の前、所有代名詞は名詞句の代わり。**Your seat is here.（あなたの席はここです）** と **Yours is here.（あなたの席はここです）**。its（それの）と it's（it is / it hasの短縮形）を区別する。
+
+## 3.8 冠詞を付けない場合
+**Cats are friendly.（猫は人なつこいです）** は種類全般を述べる複数名詞。**Water is important.（水は大切です）** は不可算名詞一般。特定の水なら **The water in this bottle is cold.（この瓶の水は冷たいです）**。固有名詞 Japan は通常冠詞なしだが the United States のような例外もある。
+
+## 3.9 数量・不定代名詞
+**Some students came early.（何人かの生徒は早く来ました）**、**Some came early.（何人かは早く来ました）**。後者の some は名詞の代わり。**I have two pens. One is blue and the other is red.（ペンが2本あります。一方は青、もう一方は赤です）**。one は可算名詞の代用、the other は特定された二つのうち残りの一つ。**I need another one.（もう一つ必要です）** は追加の一つ。**Both are useful.（両方とも役に立ちます）**、**Everyone is ready.（全員準備できています）**。everyone は単数扱い。**Nobody knows.（誰も知りません）** は nobody 自体が否定を含むため通常さらに don't を加えない。
+
+## 3.10 確認問題
+1. I saw ___ at the station.（sheを適切な形に）
+2. It is ___ umbrella.（a/an）
+3. This is not my notebook. It is ___.（heの所有代名詞）
+4. Two ___ are in the park.（child）
+5. everyone の後のbe動詞は is/are のどちらか。
+
+解答: 1. her（私は駅で彼女を見かけました） 2. an（傘です） 3. his（彼のものです） 4. children（公園に子供が2人います） 5. is。
+
 ## 参考資料
 - [Cambridge Dictionary English Grammar Today](https://dictionary.cambridge.org/grammar/british-grammar/)

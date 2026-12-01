@@ -11,6 +11,47 @@
 **I have been studying for two hours.（私は2時間ずっと勉強しています）** は have/has been＋-ing で、過去から現在へ続く活動の進行を強調する。状態動詞には通常現在完了の方が自然：**I have known her for years.（私は何年も彼女を知っています）**。
 ## 5.6 時間軸
 過去形：過去の一点に注目。現在完了：過去と現在のつながりに注目。現在完了進行形：現在まで続く活動の経過に注目。否定は **I haven't finished.（私はまだ終えていません）**、疑問は **Have you finished?（もう終えましたか）**。
+
+## 5.7 動詞の形を作る
+規則動詞の過去形・過去分詞は多くが -ed。live → lived（住む）、study → studied（勉強する）、stop → stopped（止まる）。短い強勢のある母音＋子音で終わる一部の語では子音字を重ねる。不規則動詞は三つの形を別に覚える。
+-ing形は read → reading、make → making、run → running、lie → lying。最後の発音しない e を落とすなどの規則があるが、see → seeing のような例外もある。
+
+| 形 | 用例 | 和訳 |
+| --- | --- | --- |
+| 原形 | I read every day. | 私は毎日読みます。 |
+| 三単現 | She reads every day. | 彼女は毎日読みます。 |
+| 過去形 | She read yesterday. | 彼女は昨日読みました。 |
+| 過去分詞 | She has read the book. | 彼女はその本を読み終えています。 |
+| -ing形 | She is reading now. | 彼女は今読んでいます。 |
+
+read は綴りが同じでも原形 /riːd/、過去形・過去分詞 /red/ と発音が異なる。
+
+## 5.8 過去の否定・進行形の対照
+**I didn't go there.（私はそこへ行きませんでした）**、**Did she go there?（彼女はそこへ行きましたか）**。did が過去を表すため went ではなく go。
+**I watched TV last night.（昨夜テレビを見ました）** は出来事を述べる。**I was watching TV when you called.（あなたが電話したときテレビを見ていました）** はその時点で進行中だったことを述べる。否定は **I wasn't watching TV.（テレビを見ていませんでした）**、疑問は **Were you watching TV?（テレビを見ていましたか）**。
+
+## 5.9 現在完了の重要な語
+- 完了・結果：**I've just finished my homework.（宿題をちょうど終えたところです）**。just は直前、already はすでに、yet は疑問・否定で「もう・まだ」。
+- 経験：**Have you ever visited Osaka?（大阪を訪れたことがありますか）**、**I've never visited Osaka.（大阪を訪れたことがありません）**。ever はこれまでに、never は一度もない。
+- 継続：**She has lived here since April.（彼女は4月からここに住んでいます）**、**How long have you lived here?（どのくらいここに住んでいますか）**。
+
+現在完了は今とつながる範囲を扱うため、通常 yesterday、last week のように完結した過去の一点を直接示す副詞句とは組み合わせない。**I went to Nara yesterday.（昨日奈良へ行きました）** が自然。**Have you been to Nara?（奈良へ行ったことがありますか）** は経験を尋ねる。**She has gone to Nara.（彼女は奈良へ行ってしまいました）** はまだ戻っていないことを示しやすい。
+
+## 5.10 完了進行形の否定・疑問
+**He has been waiting for an hour.（彼は1時間ずっと待っています）**。否定 **He hasn't been waiting long.（彼は長くは待っていません）**、疑問 **How long has he been waiting?（彼はどのくらい待っていますか）**。**I've written three letters.（手紙を3通書きました）** は結果の数、**I've been writing letters.（手紙を書き続けています）** は活動に焦点。完了進行形は現在も継続中の場合に限らず、直前まで続いた活動を表すこともある。
+
+## 5.11 未来表現の否定・疑問
+**I won't go tomorrow.（明日は行きません）**、**Will you help me?（手伝ってくれますか）**。won't = will not。**She isn't going to play today.（彼女は今日プレーする予定はありません）**、**Are you going to cook dinner?（夕食を作る予定ですか）**。will と be going to の意味は重なる場合があり、どちらかが常に正しいとは限らない。
+
+## 5.12 確認問題
+1. I (visit) my aunt last Sunday. の正しい形。
+2. He (watch) TV when I arrived. を過去進行形に。
+3. She (live) here for five years. を現在完了に。
+4. 「2時間ずっと走っています」を I から現在完了進行形で。
+5. I have finished it yesterday. を過去形の自然な文に。
+
+解答: 1. visited（先週の日曜日におばを訪ねました） 2. was watching（私が着いたとき彼はテレビを見ていました） 3. has lived（彼女は5年間ここに住んでいます） 4. I have been running for two hours. 5. I finished it yesterday.（昨日それを終えました）。
+
 ## 参考資料
 - [British Council Past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple)
 - [文部科学省 中学校学習指導要領解説](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf)

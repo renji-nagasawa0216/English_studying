@@ -11,5 +11,56 @@
 句は単語がまとまって役割を果たすもの、節は主語と動詞を中心にしたまとまり。**after school**（放課後）は句、**when I get home**（私が帰宅するとき）は節。**I study when I get home.（私は帰宅したら勉強します）** のように一つの文に複数の節が入る場合もある。
 ## まとめと確認
 「主語は何か」「動詞は何か」「必要な目的語・補語は何か」を順番に探す。**They play soccer.（彼らはサッカーをします）** の目的語は **soccer**。
+
+## 2.6 文型を使い分ける
+主語を S、動詞を V、目的語を O、補語を C と書く。文型は、動詞がどのような要素を必要とするかの整理である。
+
+| 文型 | 英文 | 日本語 | 意味の関係 |
+| --- | --- | --- | --- |
+| SV | The baby cried. | 赤ちゃんが泣いた。 | SがVする |
+| SVC | He became a teacher. | 彼は教師になった。 | SがCになる |
+| SVC | You look tired. | 疲れているようですね。 | SがCに見える |
+| SVC | That bag is mine. | あのかばんは私のものだ。 | SとCが同じ物を指す |
+| SVO | She found it. | 彼女はそれを見つけた。 | SがOをVする |
+| SVOO | She showed me a map. | 彼女は私に地図を見せた。 | 人に物・内容を示す |
+| SVOC | We painted the wall blue. | 壁を青く塗った。 | OがCになる |
+| SVOC | We named the dog Pochi. | 犬をポチと名付けた。 | OをCと呼ぶ |
+
+**You look tired.** の look は「見る」でなく「〜に見える」という連結動詞の用法。tired は主語を説明するので補語。**Look at the sky.（空を見てください）** の look とは使い方が異なる。
+
+## 2.7 目的語が長くなる場合
+目的語は名詞1語だけとは限らない。
+- **I enjoy drawing pictures.（絵を描くことを楽しんでいます）**：動名詞句が目的語。
+- **I want to draw a picture.（絵を描きたいです）**：to不定詞が目的語。
+- **I know how to draw a cat.（猫の描き方を知っています）**：疑問詞＋to不定詞が目的語。
+- **I know that you are busy.（あなたが忙しいことを知っています）**：that節が目的語。
+- **I know where she lives.（彼女がどこに住んでいるか知っています）**：疑問詞節が目的語。
+
+SVOOにも長い目的語が入る。間接目的語は伝える相手、直接目的語は伝える物・内容。
+- **She gave me a ticket.（彼女は私に切符をくれました）**：me が間接目的語、a ticket が直接目的語。
+- **He taught me how to swim.（彼は私に泳ぎ方を教えました）**：how to swim が直接目的語。
+- **She told me that the store was closed.（彼女は店が閉まっていたと私に教えました）**：that節が直接目的語。
+- **Please tell me where the station is.（駅がどこにあるか教えてください）**：疑問詞節が直接目的語。
+
+give などは **She gave a ticket to me.（彼女は切符を私にくれました）** と言い換えられる。buy のように for を使う動詞もあるが、すべてのSVOOがこの形に書き換えられるとは限らない。
+
+## 2.8 原形不定詞を用いる文型
+**My teacher made me read the passage.（先生は私にその文章を読ませました）** の read は to のない不定詞（原形不定詞）。me が読む人。**Let me try.（私に試させてください）** では let＋目的語＋原形。**I saw a bird fly away.（鳥が飛び去るのを見ました）** は知覚動詞の用法。動詞によって後ろの形が決まり、すべての動詞で原形にできるわけではない。**I want you to try.（あなたに試してほしいです）** は want＋目的語＋to不定詞（第9章）。
+
+## 2.9 単文・重文・複文
+- 単文：**I went home.（私は帰宅しました）**。主節が一つ。
+- 重文：**I went home, and my brother stayed at school.（私は帰宅し、弟は学校に残りました）**。独立した節を対等に結ぶ。
+- 複文：**I went home because I felt sick.（気分が悪かったので帰宅しました）**。主節に理由の従属節が付く。
+
+接続詞でつなぐ語句の種類に注目する。I like tea and coffee.（私は紅茶とコーヒーが好きです）は名詞を結んでおり、重文ではない。
+
+## 2.10 確認問題
+1. The soup smells good.（そのスープはいい匂いがする）の補語は何か。
+2. She showed me a picture.（彼女は私に写真を見せた）の間接目的語と直接目的語を答える。
+3. Let him ___ the game.（彼にその試合を見させてください；watchを適切な形に）
+4. I stayed home because it was cold.（寒かったので家にいた）は単文・重文・複文のどれか。
+
+解答: 1. good 2. me / a picture 3. watch 4. 複文。
+
 ## 参考資料
 - [British Council Clause structure and verb patterns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns)
