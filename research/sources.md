@@ -29,3 +29,9 @@ EJDict-hand: kujirahand/EJDict（https://github.com/kujirahand/EJDict）、配�
 - M1/M2の関連節の全文確認、複数の検定教科書の公開年間指導計画の本文突合。
 - すべての文法説明・用法について必要に応じB1/C1/O1の個別項目で確認。
 - 語彙候補からの適切な選定・和訳・品詞・曖昧性の全件レビュー。
+
+## 追加調査（2026-12-01）
+
+- [開隆堂：令和7年度版中学校教科書年間指導計画作成資料](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/index.htm)
+- [Sunshine 1年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_1.pdf)、[2年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_2.pdf)、[3年](https://www.kairyudo.co.jp/contents/04_shiryo/nenkei/chu/data/siryo_nenkei_3.pdf)：各4頁。公開PDFを取得し、抽出本文と1年p.3、2年p.3、3年p.2のページ画像を部分確認。全単元の照合は未完了。
+- CEFR-J 1.5のA1/A2を参考に日本語の意味を自作。補充113見出し語は生活・学校・社会的話題の読解に役立つ語を選び、一部B1/B2相当も含む。特定の検定教科書の完全な語彙再現ではない。品詞・同義語・綴りの最終精査は未完了。
