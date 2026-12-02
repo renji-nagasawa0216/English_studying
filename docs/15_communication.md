@@ -1,10 +1,11 @@
 # 第15章 コミュニケーション
+ここでは第4・6章で学んだ疑問・命令・助動詞などの文法形式と、それを会話で何のために使うかを区別する。同じ依頼でも相手との関係、状況、声の調子で適切な言い方が変わる。
 ## 15.1 あいさつと自己紹介
 **Hello. I'm Yuki. Nice to meet you.（こんにちは。ユキです。はじめまして）**。**I'm from Japan.（日本出身です）**、**I like music.（音楽が好きです）** と情報を加える。
 ## 15.2 依頼と応答
-**Could you open the window, please?（窓を開けていただけますか）** は丁寧な依頼。**Sure.（もちろん）** / **Sorry, I can't.（すみません、できません）**。**Would you like some tea?（お茶はいかがですか）** は申し出。**Yes, please.（はい、お願いします）**。
+**Could you open the window, please?（窓を開けていただけますか）** は丁寧な依頼。文法上は疑問文でも、普通は相手の能力を調べるのでなく、窓を開ける行動を求めている。Open the window.（窓を開けて）も文法的には正しいが、初対面の人への依頼には命令的に響く場合がある。Could you open the window, please? と同じ行動を求めても伝え方が異なる。**Sure.（もちろん）** / **Sorry, I can't.（すみません、できません）**。**Would you like some tea?（お茶はいかがですか）** は申し出。**Yes, please.（はい、お願いします）**。
 ## 15.3 提案と誘い
-**Let's play soccer.（サッカーをしましょう）**、**How about going to the park?（公園へ行くのはどうですか）**、**Why don't we study together?（一緒に勉強しませんか）**。表現ごとに後続の動詞の形が異なる。
+**Let's play soccer.（サッカーをしましょう）**、**How about going to the park?（公園へ行くのはどうですか）**、**Why don't we study together?（一緒に勉強しませんか）**。表現ごとに後続の動詞の形が異なる。Let's と Why don't we の後は原形、How about の後に動作を置くなら -ing 形を使う（第9章）。
 ## 15.4 確認と聞き返し
 **Could you say that again?（もう一度言っていただけますか）**、**What does this word mean?（この語は何という意味ですか）**、**Do you mean this one?（これのことですか）**。分からないときに確認することもコミュニケーション能力。
 ## 15.5 発表とやり取り
