@@ -1,17 +1,25 @@
 # 第11章 関係代名詞
+第7章では形容詞や前置詞句、第10章では分詞で名詞を説明した。ここでは主語や時制を担う動詞を含む節で名詞を説明する。例えば a singing girl（歌っている少女）に対し a girl who sings every day（毎日歌う少女）なら、習慣を述べる節を名詞の後ろに置ける。
 ## 11.1 名詞を詳しく説明する
-**I know the girl who plays the piano.（私はピアノを弾く少女を知っています）**。who plays the piano は直前の girl を説明する関係節。説明される名詞を先行詞と呼ぶ。日本語では説明を前に置くが、英語では後ろから説明する。
+**I know the girl who plays the piano.（私はピアノを弾く少女を知っています）**。who plays the piano は直前の girl を説明する関係節。説明される名詞を先行詞と呼ぶ。日本語ではこのような説明を名詞の前に置くが、英語の関係節は通常名詞の後ろに置く。形容詞など英語でも前に置く説明はある。
 ## 11.2 主格と目的格
-**The boy who lives here is my friend.（ここに住む少年は私の友人です）** の who は関係節の主語。**The book that I bought is interesting.（私が買った本は面白いです）** の that は bought の目的語で、制限用法では書き言葉でも話し言葉でも省略できることがある：**The book I bought is interesting.**。主格 who を安易に省略しない。
+**The boy who lives here is my friend.（ここに住む少年は私の友人です）** の who は関係節の主語。**The book that I bought is interesting.（私が買った本は面白いです）** の that は bought の目的語で、どの本を指すかを限定する制限用法では、書き言葉でも話し言葉でも省略できることがある：**The book I bought is interesting.**。主格 who を安易に省略しない。
 ## 11.3 人と物
 人には who/that、物には which/that を使うことが多い。**This is the bag which I lost.（これは私がなくしたかばんです）**。that を使えない構文や、コンマ付きの追加説明などは発展事項として区別する。
 ## 11.4 関係代名詞と疑問詞
-**Who is he?（彼は誰ですか）** の who は質問。**the man who helped me（私を助けた男性）** の who は名詞の説明をつなぐ。同じ形でも役割が異なる。
+**Who is he?（彼は誰ですか）** の who は質問。**the man who helped me（私を助けた男性）** の who は名詞の説明をつなぐ。同じ形でも役割が異なる。Who helped me?（誰が私を助けたのか）では人を尋ねるが、I know the man who helped me.（私を助けた男性を知っている）では who helped me が man を説明し、文全体は質問ではない。
 
 ## 11.5 二つの文から関係節へ
 **I have a friend. He lives in Canada.（私には友人がいます。彼はカナダに住んでいます）** の He は friend を指す。同じ人を一つの名詞句にまとめると **I have a friend who lives in Canada.（カナダに住む友人がいます）**。who は説明を結びつけると同時に関係節の主語になる。
 
-**This is a book. I bought it yesterday.（これは本です。昨日それを買いました）** → **This is a book that I bought yesterday.（これは昨日買った本です）**。it は bought の目的語。that がその役割を担うため、I bought it と代名詞を重ねない。
+**This is a book. I bought it yesterday.（これは本です。昨日それを買いました）** → **This is a book that I bought yesterday.（これは昨日買った本です）**。it は bought の目的語。学校文法では that がその役割を担うと説明するため、I bought it と代名詞を重ねない。別の文法体系では関係節の that を接続の標識とし、目的語の位置に空所があると分析する。どちらの説明でも、bought の対象が先行詞 book であるという点は共通する。
+
+```text
+This is [a book [that I bought __ yesterday]].
+         ↑                  │
+         └──── 買った対象 ──┘
+```
+空所 __ は説明用の印で、実際の英文に書かない。
 
 | 先行詞 | 関係節の中の役割 | 基本形 | 英文（和訳） |
 | --- | --- | --- | --- |
