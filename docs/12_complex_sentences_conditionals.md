@@ -1,15 +1,16 @@
 # 第12章 複合文と仮定法
+第8章では理由・条件・時を加える節、第11章では名詞を説明する節を学んだ。本章では考えや疑問の内容を表す節と、現実から離れた条件の表し方を学ぶ。節の形が似ていても、文中の役割や話し手の意図は別々に考える。
 ## 12.1 that節
 **I think that she is kind.（私は彼女が親切だと思います）**。that she is kind は「何を思うか」という内容を表す節。口語ではこの that を省くことも多い。
 ## 12.2 間接疑問文
 **Where does he live?（彼はどこに住んでいますか）** に対し **I know where he lives.（私は彼がどこに住んでいるか知っています）** は疑問の内容を文に埋め込むため、普通の語順（主語＋動詞）になる。**I know where does he live.** は通常の間接疑問文として誤文。
 ## 12.3 仮定法の基本
-**If I were a bird, I could fly.（もし私が鳥なら、飛べるのに）** は現実とは異なる想像。条件節に過去形を使っても、過去の事実を述べているとは限らない。**If I had time, I would help you.（もし時間があれば、あなたを手伝うのに）**。**If it rains tomorrow, I will stay home.（もし明日雨なら家にいます）** は現実に起こり得る条件で、通常の条件表現。違いは現実との距離。
+**If I were a bird, I could fly.（もし私が鳥なら、飛べるのに）** は現実とは異なる想像。条件節に過去形を使っても、過去の事実を述べているとは限らない。**If I had time, I would help you.（もし時間があれば、あなたを手伝うのに）**。**If it rains tomorrow, I will stay home.（もし明日雨なら家にいます）** は現実に起こり得る条件で、通常の条件表現。違いは現実との距離。同じ明日の場面なら If I have time tomorrow, I will help you.（明日時間があれば手伝う）に対し If I had time tomorrow, I would help you.（明日時間があれば手伝うのに）は、明日の時間が取れそうにないなど、条件を現実から遠いものとして述べる。had という形でも tomorrow と共に使える。
 ## 12.4 その他の主要構文
-**This box is too heavy to lift.（この箱は重すぎて持ち上げられません）**、**She is so kind that everyone likes her.（彼女はとても親切なので皆に好かれます）**、**It takes ten minutes to walk there.（そこへ歩くのに10分かかります）**。語順をまとまりで理解する。
+**This box is too heavy to lift.（この箱は重すぎて持ち上げられません）**、**She is so kind that everyone likes her.（彼女はとても親切なので皆に好かれます）**、**It takes ten minutes to walk there.（そこへ歩くのに10分かかります）**。too heavy to lift では too が程度の過剰さ、to lift がその程度ではできない動作を示し、持ち上げる対象は this box。so kind that everyone likes her では so が程度、that 以下がその結果。It takes ten minutes to walk there では it が形式上の主語、ten minutes が必要な時間、to walk there が時間のかかる行動を示す。
 
 ## 12.5 内容を表すthat節
-**I think (that) you are right.（あなたは正しいと思います）** は think の内容を表す。that は関係代名詞の that と異なり、後ろの節の主語・目的語を兼ねない。**I'm glad that you came.（来てくれてうれしいです）** では that節が形容詞 glad の内容・理由を説明。**I'm sure that she will come.（彼女が来ると確信しています）** も主語＋be＋形容詞＋that節の形。
+**I think (that) you are right.（あなたは正しいと思います）** は think の内容を表す。that は関係代名詞の that と異なり、後ろの節の主語・目的語を兼ねない。**I know that you bought a book.（あなたが本を買ったことを知っている）** では you が主語、a book が目的語で、that 以下は know の内容。**I know the book that you bought.（あなたが買った本を知っている）** では you bought の対象は前の book で、that 以下は book を説明する。**I'm glad that you came.（来てくれてうれしいです）** では that節が形容詞 glad の内容・理由を説明。**I'm sure that she will come.（彼女が来ると確信しています）** も主語＋be＋形容詞＋that節の形。
 **She told me that she was busy.（彼女は忙しいと私に言いました）** は第4文型の応用。伝える相手 me と内容のthat節がある。**He says that he likes soccer.（彼はサッカーが好きだと言います）** は伝えた内容に焦点を当てる。say は通常 tell me と同じ語順にはならず **He said to me that ...（私に〜と言いました）** の形などを使う。
 
 ## 12.6 間接疑問と疑問詞節
