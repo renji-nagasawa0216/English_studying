@@ -58,7 +58,7 @@
 | every | 可算単数 | every morning（毎朝） |
 | both | 可算複数 | both bags（両方のかばん） |
 
-**There is a little milk left.（牛乳が少し残っています）** と **There is little milk left.（牛乳はほとんど残っていません）** は同じ少量でも話し手の評価が異なる。some/any は第3章の数量代名詞としても働く。**Do you have any pens?（ペンを持っていますか）** に **I don't have any.（1本も持っていません）** と答える場合、any が pens を含む意味を担う。肯定文で **Any student can join.（どの生徒でも参加できます）** のように使う場合もある。
+**There is a little milk left.（牛乳が少し残っています）** と **There is little milk left.（牛乳はほとんど残っていません）** は同じ少量でも話し手の評価が異なる。some/any は第3章で学んだ some と同様、名詞句の代わりとしても働く。**Do you have any pens?（ペンを持っていますか）** に **I don't have any.（1本も持っていません）** と答える場合、any が pens を含む意味を担う。肯定文で **Any student can join.（どの生徒でも参加できます）** のように使う場合もある。
 
 ## 7.9 確認問題
 1. She speaks English (good/well).
