@@ -33,7 +33,7 @@ This letter    was written    by Ken.
 
 ## 10.6 分詞の位置と働き
 **a running dog（走っている犬）**、**a used bike（中古の自転車）**。単語一つの説明は名詞の前に置くことが多い。**the boy running in the park（公園で走っている少年）**、**the bike used by my brother（兄／弟が使っている自転車）** では説明が長いので名詞の後ろに置く。
-現在分詞は修飾される名詞自身が動作する関係、過去分詞はその名詞が動作を受ける関係を表すことが多い。ただし **a fallen leaf（落ち葉）** のように自動詞の完了状態を表す過去分詞もある。
+現在分詞は修飾される名詞自身が動作する関係、過去分詞はその名詞が動作を受ける関係を表すことが多い。ただし **a fallen leaf（落ち葉）** のように自動詞の完了状態を表す過去分詞もある。「現在分詞」「過去分詞」は動詞の形の名前で、現在・過去の時刻をそれ自体で表すわけではない。a sleeping baby yesterday という過去の場面でも sleeping の形を使える。
 
 **The girl is singing.（少女は歌っています）** は進行形。**The girl singing on the stage is my sister.（舞台で歌っている少女は私の姉／妹です）** は singing on the stage が girl を説明し、文全体の動詞は is。長い名詞句の中の分詞を文全体の時制を担う動詞と混同しない。
 
