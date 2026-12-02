@@ -28,6 +28,8 @@ look at（見る）、look for（探す）、look after（世話をする）の�
 
 前置詞の直後に動作を表す語を置くなら動名詞が基本。look forward to の to は前置詞なので、I look forward to seeing you.（会えるのを楽しみにしています。）となる。
 
+**I used to walk to school.（以前は歩いて通学していました）** と **I am used to walking to school.（歩いて通学することに慣れています）** を比較する。前者の used to の後は動詞の原形で、過去の習慣・状態を表す。後者の be used to の to は前置詞で、後に名詞や動名詞を置く（第9章）。綴りが似ていても意味と構造が異なる。
+
 ## 16.4 文脈で意味を推測する
 
 I was thirsty, so I drank a glass of water.（私はのどが渇いていたので、水を一杯飲んだ。）thirsty が分からなくても、水を飲んだ理由から推測できる。指示語・接続詞・同じ話題の語に注目し、推測できない語や重要な語は辞書で調べる。
