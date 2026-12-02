@@ -30,28 +30,28 @@
 英語の表現の丁寧さは語形だけで決まらない。話す状況・声の調子・相手との関係を考える。ある表現が全文化・全場面で同じ意味になると決めつけない。
 
 ## 15.7 やり取りの演習
-**場面A：店で買う**
-A: Can I help you?（何かお探しですか）
-B: Yes, I'm looking for a blue bag.（はい、青いかばんを探しています）
-A: How about this one?（こちらはいかがですか）
-B: It looks nice. How much is it?（よさそうですね。いくらですか）
-A: It's twenty dollars.（20ドルです）
+**場面A：店で買う**  
+A: Can I help you?（何かお探しですか）  
+B: Yes, I'm looking for a blue bag.（はい、青いかばんを探しています）  
+A: How about this one?（こちらはいかがですか）  
+B: It looks nice. How much is it?（よさそうですね。いくらですか）  
+A: It's twenty dollars.（20ドルです）  
 B: I'll take it.（これをください）
 
-**場面B：会話を続ける**
-A: What did you do last weekend?（先週末は何をしましたか）
-B: I went hiking with my family.（家族とハイキングに行きました）
-A: That sounds fun. Where did you go?（楽しそうですね。どこに行きましたか）
-B: We went to a mountain near our town.（町の近くの山に行きました）
-A: Did you take any pictures?（写真を撮りましたか）
+**場面B：会話を続ける**  
+A: What did you do last weekend?（先週末は何をしましたか）  
+B: I went hiking with my family.（家族とハイキングに行きました）  
+A: That sounds fun. Where did you go?（楽しそうですね。どこに行きましたか）  
+B: We went to a mountain near our town.（町の近くの山に行きました）  
+A: Did you take any pictures?（写真を撮りましたか）  
 B: Yes. I'll show you later.（はい、後で見せます）
 
 相手の答えに反応して、関連する質問を一つ加えると会話が続きやすい。台本を丸暗記するだけでなく、場所・活動・時間を自分の情報に置き換えて即興で答える。
 
-**場面C：社会的話題について意見交換**
-A: I think we should use fewer plastic bags.（レジ袋をもっと減らすべきだと思います）
-B: I agree. We can bring our own bags.（賛成です。自分の袋を持参できます）
-A: Why is that important?（なぜそれが重要ですか）
+**場面C：社会的話題について意見交換**  
+A: I think we should use fewer plastic bags.（レジ袋をもっと減らすべきだと思います）  
+B: I agree. We can bring our own bags.（賛成です。自分の袋を持参できます）  
+A: Why is that important?（なぜそれが重要ですか）  
 B: Because we can reduce waste.（ごみを減らせるからです）
 
 相手の意見を聞いてから、賛否・理由・具体的な提案を伝える。話題が理解できない場合には、聞き返しや簡単な言い換えを使う。
