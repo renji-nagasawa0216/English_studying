@@ -1,8 +1,9 @@
 # 第8章 接続詞と比較
+第2章で、節は文に近いまとまりだと学んだ。ここでは節同士の関係を明示する方法と、第7章の形容詞・副詞を使って程度を比べる方法を学ぶ。二つは別の文法事項である。
 ## 8.1 接続詞
-**I like tea and coffee.（私はお茶とコーヒーが好きです）** の and は同等の語句を結ぶ。**I was tired, but I studied.（疲れていましたが、勉強しました）** の but は対比。**I stayed home because it rained.（雨が降ったので家にいました）** の because は理由の節を導く。**If it rains, I will stay home.（雨が降ったら家にいます）** では if 節が未来の条件でも通常現在形 rains を使う。**When I got home, I called her.（帰宅したとき彼女に電話しました）** も時の節。
+**I like tea and coffee.（私はお茶とコーヒーが好きです）** の and は同等の語句を結ぶ。**I was tired, but I studied.（疲れていましたが、勉強しました）** の but は対比。**I stayed home because it rained.（雨が降ったので家にいました）** の because は理由の節を導く。I stayed home はそれだけで文になり、because it rained はその理由を加える従属節。対して It rained, and I stayed home.（雨が降り、家にいた）は二つの独立した節を対等につなぎ、and 自体は理由を指定しない。**If it rains, I will stay home.（雨が降ったら家にいます）** では if 節が未来の条件でも通常現在形 rains を使う。**When I got home, I called her.（帰宅したとき彼女に電話しました）** も時の節。
 ## 8.2 比較級・最上級
-**Ken is taller than Tom.（ケンはトムより背が高いです）** は2者を比べる比較級。**Ken is the tallest in his class.（ケンはクラスで一番背が高いです）** は範囲内の最上級。**as tall as（～と同じくらい背が高い）** は原級を用いる。長い形容詞は **more beautiful / most beautiful**、不規則形は **good → better → best**。比較表現で何を比べているかを意識する。
+**Ken is taller than Tom.（ケンはトムより背が高いです）** は2者を比べる比較級。**Ken is the tallest in his class.（ケンはクラスで一番背が高いです）** は範囲内の最上級。**as tall as（～と同じくらい背が高い）** は原級（比較級・最上級に変えていない基本の形）を用いる。Ken is as tall as Tom.（ケンはトムと同じくらい背が高い）と Ken is taller than Tom. では、同じ人の身長を比べるが、等しいか上回るかが違う。長い形容詞は **more beautiful / most beautiful**、不規則形は **good → better → best**。比較表現で何を比べているかを意識する。
 ## 8.3 よく使う比較
 **This book is less expensive than that one.（この本はあちらの本より安いです）** は less＋形容詞。**I like apples better than oranges.（私はオレンジよりリンゴが好きです）** では better を使う。
 
@@ -21,7 +22,7 @@
 | if | 条件 | If you need help, ask me.（助けが必要なら私に聞いてください） |
 | although | 譲歩（補足） | Although it was cold, we went outside.（寒かったけれど外に出ました） |
 
-because の後は節、because of の後は名詞句。**The game was canceled because of the rain.（雨のため試合が中止されました）**。未来の時・条件を表す副詞節では **when he comes tomorrow（彼が明日来るとき）** のように現在形が普通。間接疑問文の **I don't know when he will come.（いつ彼が来るか分かりません）** は副詞節ではないため will が使える。
+because の後は節、because of の後は名詞句。**The game was canceled because of the rain.（雨のため試合が中止されました）**。未来の時・条件を表す副詞節では **when he comes tomorrow（彼が明日来るとき）** のように現在形が普通。間接疑問文の **I don't know when he will come.（いつ彼が来るか分かりません）** は know の内容（何が分からないか）を表す節であり、時を追加する副詞節ではないため will が使える。間接疑問は第12章で詳しく学ぶ。
 
 ## 8.5 比較の形の作り方
 | 原級 | 比較級 | 最上級 |
