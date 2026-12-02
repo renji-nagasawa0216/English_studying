@@ -44,7 +44,7 @@
 **listen to music（音楽を聴く）**、**look at the sky（空を見る）** のように動詞と前置詞の組合せを一まとまりで学ぶ。**look for**（探す）と **look at**（見る）は意味が異なる。
 
 ## 7.7 数量
-**many books（多くの本）** は可算名詞、**much water（多くの水）** は不可算名詞。**some apples（いくつかのリンゴ）**、**some milk（いくらかの牛乳）**。疑問・否定では any がよく用いられるが、勧誘では **Would you like some tea?（お茶はいかがですか）** のように some を使う。
+many は複数の可算名詞と組み合わせる：**many books（多くの本）**。much は不可算名詞と組み合わせる：**much water（多くの水）**。many / much 自体が名詞なのではなく、ここでは名詞の数や量を限定する語である。**some apples（いくつかのリンゴ）**、**some milk（いくらかの牛乳）**。疑問・否定では any がよく用いられるが、勧誘では **Would you like some tea?（お茶はいかがですか）** のように some を使う。
 
 ## 7.8 数・量と限定
 | 表現 | 合う名詞 | 意味と例 |
