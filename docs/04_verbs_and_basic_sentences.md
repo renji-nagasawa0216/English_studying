@@ -1,5 +1,5 @@
 # 第4章 動詞と基本文
-第2章で学んだ文の骨格を、主語の違いや否定・質問に応じて組み替える。まず人称（話し手 I/we、聞き手 you、それ以外 he/she/it/they や名詞）を区別する。単数・複数は第3章を参照。
+第2章で学んだ文の骨格を、主語の違いや否定・質問に応じて組み替える。まず人称（1人称＝話し手 I/we、2人称＝聞き手 you、3人称＝それ以外 he/she/it/they や名詞）を区別する。単数・複数は第3章を参照。
 
 ## 4.1 be動詞
 **I am a student.（私は生徒です）**、**She is busy.（彼女は忙しいです）**、**They are here.（彼らはここにいます）**。be動詞は主語が何であるか（a student）、どんな状態か（busy）、どこにいるか（here）などを表す。日本語の「です」と常に一対一に対応するわけではない。主語の人称・数に合わせて am/is/are が変わることを一致という。否定は **She is not busy.（彼女は忙しくありません）**。疑問文は **Is she busy?（彼女は忙しいですか）**。応答は **Yes, she is.（はい、そうです）**。
@@ -17,7 +17,7 @@
 **I play tennis.（私はテニスをします）**。否定は **I do not play tennis.（私はテニスをしません）**、疑問は **Do you play tennis?（あなたはテニスをしますか）**。do はここでは質問・否定を支える助動詞（別の動詞と組み合わせて文法上の働きを担う動詞）であり「する」という意味ではない。三人称単数現在：**She plays tennis.（彼女はテニスをします）**、**She does not play tennis.（彼女はテニスをしません）**、**Does she play tennis?（彼女はテニスをしますか）**。does の後は原形（辞書の見出しに使う基本の形）play。肯定文では plays に現在・三人称単数の印があり、疑問文・否定文ではその印を does が担う。She plays tennis. → Does she play tennis? → She does not play tennis. の三文で、行う人・動作・対象は同じ。be動詞の文では別に do を加えず、be 自体で疑問・否定を作る。
 
 ## 4.4 人称と短縮形
-人称は話し手（1人称）、聞き手（2人称）、それ以外（3人称）を区別する。we は1人称複数、you は2人称単数・複数、they は3人称複数。一般動詞の三単現の -s/-es は「3人称・単数・現在」の三条件がそろい、その一般動詞自身が時制を担う場合に付く。否定・疑問で does がある場合やcan など（第6章で扱う法助動詞）の後では原形を使う。名詞句が長くても中心の名詞を見て判断する。
+人称は話し手（1人称）、聞き手（2人称）、それ以外（3人称）を区別する。we は1人称複数、you は2人称単数・複数、they は3人称複数。一般動詞の三単現の -s/-es は「3人称・単数・現在」の三条件がそろい、その一般動詞自身が時制を担う場合に付く。否定・疑問で does がある場合や can など（第6章で扱う法助動詞）の後では原形を使う。名詞句が長くても中心の名詞を見て判断する。
 My two friends like music.（私の友人2人は音楽が好きです）では friends が複数、My friend from Canada likes music.（カナダ出身の友人は音楽が好きです）では friend が単数。
 短縮形 I'm = I am、you're = you are、he's = he is（文脈により he has）、aren't = are not、isn't = is not、wasn't = was not、weren't = were not。所有の 's との区別は3章。短縮形は会話やくだけた文でよく使う。
 
@@ -46,7 +46,7 @@ I と you 以外の単数（he/she/it、Ken、my motherなど）を三人称単�
 **There is a cat in the room.（部屋に猫が1匹います）** は新たな存在を紹介する。複数なら **There are two cats.（猫が2匹います）**。**isn't, don't, doesn't** の短縮形は会話でよく使われる。
 
 ## 4.10 存在・天候・感嘆
-**Are there any shops near here?（この近くに店はありますか）**、**There aren't any shops here.（ここに店はありません）**。存在を述べる there は普通の場所の副詞 there（そこに）と役割が違う。**It is sunny today.（今日は晴れです）**、**It is three o'clock.（3時です）** の it は具体的な物を指さない。
+**Are there any shops near here?（この近くに店はありますか）**、**There aren't any shops here.（ここに店はありません）**。存在を述べる there は普通の場所の副詞 there（そこに）と役割が違う。**There is a cat there.（そこに猫が1匹います）** では最初の there が存在を述べる構文の一部、最後の there が場所を示す副詞である。**It is sunny today.（今日は晴れです）**、**It is three o'clock.（3時です）** の it は具体的な物を指さない。
 
 **What a nice day!（なんてすてきな日でしょう）** は名詞句を中心に、**How fast he runs!（彼はなんて速く走るのでしょう）** は形容詞・副詞を中心に感嘆を表す。
 
@@ -60,7 +60,7 @@ be動詞の疑問文では be を前に出し、一般動詞の現在形では d
 4. There (be) two books on the desk. の動詞を選ぶ。
 5. 「遅刻しないで」を命令文で表す。
 
-解答: 1. My brother studies math every day.（弟は毎日数学を勉強します） 2. Does my brother study math every day?（弟は毎日数学を勉強しますか） 3. She isn't at home.（彼女は家にいません） 4. are（机の上に本が2冊あります） 5. Don't be late.
+解答: 1. My brother studies math every day.（兄／弟は毎日数学を勉強します） 2. Does my brother study math every day?（兄／弟は毎日数学を勉強しますか） 3. She isn't at home.（彼女は家にいません） 4. are（机の上に本が2冊あります） 5. Don't be late.
 
 ## 参考資料
 - [British Council Present simple](https://learnenglish.britishcouncil.org/free-resources/grammar/a1-a2/present-simple)
