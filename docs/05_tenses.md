@@ -9,7 +9,7 @@
 ## 5.4 現在完了
 **I have lost my key.（私は鍵をなくしてしまいました）** は過去の紛失が現在に関係する。形は have/has＋過去分詞。過去分詞は動詞の変化形で、**lose → lost → lost**、**go → went → gone** の3番目。**I lost my key yesterday.（私は昨日鍵をなくしました）** は過去時点の出来事として述べ、現在も鍵がないかどうかは文そのものでは示さない。現在完了の I have lost my key. は今の困り事として伝える場面で自然。過去形でも現在の結果が文脈から分かる場合はある。**I have been to Kyoto.（私は京都に行ったことがあります）** は経験。**I have lived here for three years.（私は3年間ここに住んでいます）** は継続。since は起点（**since 2020** 2020年から）、for は期間（**for two days** 2日間）。
 ## 5.5 現在完了進行形
-**I have been studying for two hours.（私は2時間ずっと勉強しています）** は have/has been＋-ing で、過去から現在へ続く活動の進行を強調する。状態動詞には通常現在完了の方が自然：**I have known her for years.（私は何年も彼女を知っています）**。
+**I have been studying for two hours.（私は2時間ずっと勉強しています）** は have/has been＋-ing（been は be の過去分詞）で、過去から現在へ続く活動の進行を強調する。状態動詞には通常現在完了の方が自然：**I have known her for years.（私は何年も彼女を知っています）**。
 ## 5.6 時間軸
 時制は基準時と出来事の時間との関係を文法的に示す仕組みで、英語の動詞の形には現在時制と過去時制がある。進行・完了は出来事の捉え方を示す「相（アスペクト）」として扱うことが多い。完了の分類は文法体系によって異なる。未来は助動詞などで表し、現在形で未来を述べることもある。
 
@@ -55,7 +55,7 @@ read は綴りが同じでも原形 /riːd/、過去形・過去分詞 /red/ と
 - 経験：**Have you ever visited Osaka?（大阪を訪れたことがありますか）**、**I've never visited Osaka.（大阪を訪れたことがありません）**。ever はこれまでに、never は一度もない。
 - 継続：**She has lived here since April.（彼女は4月からここに住んでいます）**、**How long have you lived here?（どのくらいここに住んでいますか）**。
 
-現在完了は今とつながる範囲を扱うため、通常 yesterday、last week のように完結した過去の時点・期間を出来事の時として直接示す副詞句とは組み合わせない。**I went to Nara yesterday.（昨日奈良へ行きました）** が自然。**Have you been to Nara?（奈良へ行ったことがありますか）** は経験を尋ねる。**She has gone to Nara.（彼女は奈良へ行ってしまいました）** はまだ戻っていないことを示しやすい。
+現在完了は今とつながる範囲を扱うため、通常 yesterday、last week のように完結した過去の時点・期間を出来事の時として直接示す副詞句（時を補うまとまり）とは組み合わせない。today や this week がまだ終わっていない期間を指す場合には、現在完了と組み合わせられる。**I went to Nara yesterday.（昨日奈良へ行きました）** が自然。**Have you been to Nara?（奈良へ行ったことがありますか）** は経験を尋ねる。**She has gone to Nara.（彼女は奈良へ行ってしまいました）** はまだ戻っていないことを示しやすい。
 
 ## 5.10 完了進行形の否定・疑問
 **He has been waiting for an hour.（彼は1時間ずっと待っています）**。否定 **He hasn't been waiting long.（彼は長くは待っていません）**、疑問 **How long has he been waiting?（彼はどのくらい待っていますか）**。**I've written three letters.（手紙を3通書きました）** は結果の数、**I've been writing letters.（手紙を書き続けています）** は活動に焦点。完了進行形は現在も継続中の場合に限らず、直前まで続いた活動を表すこともある。
@@ -77,5 +77,7 @@ The earth goes around the sun.（地球は太陽の周りを回ります）は�
 I play tennis on Sundays.（日曜にはテニスをします）と I am playing tennis now.（今テニスをしています）を比べる。進行形は be を省けない。I am not playing tennis.（私はテニスをしていません）、Are you playing tennis?（あなたはテニスをしていますか）では be の位置が変わる。一般動詞の過去形の否定・疑問は did、be動詞の過去形や過去進行形の否定・疑問は was/were を使う。
 
 ## 参考資料
+- [British Council Present perfect](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect)
+- [British Council Verb phrases](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-phrases)
 - [British Council Past simple](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/past-simple)
 - [文部科学省 中学校学習指導要領解説](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf)
