@@ -46,6 +46,12 @@ EJDict-hand: kujirahand/EJDict（https://github.com/kujirahand/EJDict）、配�
 - CEFR-J 1.5との品詞優先・次いで見出し語最低レベル照合：基礎700語（A1 621、A2 45、B1 5、未収録29）、追加1727語（A1 358、A2 1162、B1 157、B2 23、未収録27）。公式の小中学年別指定ではない。B1/B2や未収録語も中学の題材・生活語彙・固有名詞などを考慮した候補であり、一律に中学必修とはみなさない。
 - British Councilの現在形・過去形・関係代名詞を再取得。文構造ページは以前に本文を確認したが今回の再取得はエラー。Cambridge・Oxfordの直接取得403は解消していない。
 
+## 教育品質監査に向けた追加参照（2026-12-02）
+
+- British Council [Clause structure and verb patterns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns)、[Present perfect](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/present-perfect)、[Verb phrases](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-phrases) の主要説明を直接取得。文の要素と必須の場所表現、完了の現在との関係・時間副詞との制約、助動詞・非定形・受動態の形式の照合に用いた。例文は本教材用に作成。
+- Cambridge English Grammar Today の [Word classes and phrase classes](https://dictionary.cambridge.org/grammar/british-grammar/word-classes-and-phrase-)・[Clauses](https://dictionary.cambridge.org/us/grammar/british-grammar/clauses)・[Adjuncts](https://dictionary.cambridge.org/us/grammar/british-grammar/adjuncts)・[Modality: meanings and uses](https://dictionary.cambridge.org/grammar/british-grammar/modality-meanings-and-uses)・[Finite and non-finite clauses](https://dictionary.cambridge.org/uk/grammar/british-grammar/clauses-finite-and-non-finite) の検索抽出を参照。Word classes ページの直接取得は失敗。Cambridge各ページの全文照合は主張しない。
+- 本監査は既存の中学範囲の正確性・網羅性を維持しつつ、説明順序と理解の支援を改善する。学習者による実験や独立査読は行っていない。
+
 ## 最終固定版の照合（2026-12-01）
 対象教材: `1e806f54e882fbcc13304b48c827b51194329fe2`。
 - M2の印刷頁137・138の画像を再取得して言語材料・活動の一覧を確認。M1・東京書籍と開隆堂の公開年間計画6冊を再取得。British Councilの文構造・現在形・過去形・関係代名詞・文法一覧を直接取得。全出典リンク24件のうち20件は取得確認（GitHub上の語彙資料2件を含む）。Cambridgeの辞書トップ・文法ページ、Oxfordの語彙ページは403、British Councilトップはタイムアウト。取得できないページの全文確認を主張しない。
