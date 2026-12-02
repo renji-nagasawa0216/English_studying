@@ -2,7 +2,7 @@
 第7章では形容詞や前置詞句、第10章では分詞で名詞を説明した。ここでは主語や時制を担う動詞を含む節で名詞を説明する。例えば a singing girl（歌っている少女）に対し a girl who sings every day（毎日歌う少女）なら、習慣を述べる節を名詞の後ろに置ける。
 
 ## 11.1 名詞を詳しく説明する
-**I know the girl who plays the piano.（私はピアノを弾く少女を知っています）**。who plays the piano は直前の girl を説明する関係節。説明される名詞を先行詞と呼ぶ。日本語ではこのような説明を名詞の前に置くが、英語の関係節は通常名詞の後ろに置く。形容詞など英語でも前に置く説明はある。
+**I know the girl who plays the piano.（私はピアノを弾く少女を知っています）**。who plays the piano は直前の girl を説明する関係節。説明される名詞（または名詞を中心としたまとまり）を先行詞と呼ぶ。日本語ではこのような説明を名詞の前に置くが、英語の関係節は通常名詞の後ろに置く。形容詞など英語でも前に置く説明はある。
 
 ## 11.2 二つの文から関係節へ
 **I have a friend. He lives in Canada.（私には友人がいます。彼はカナダに住んでいます）** の He は friend を指す。同じ人を一つの名詞句にまとめると **I have a friend who lives in Canada.（カナダに住む友人がいます）**。who は説明を結びつけると同時に関係節の主語になる。
@@ -25,7 +25,7 @@ This is [a book [that I bought __ yesterday]].
 制限用法は、どの人・物を指すかを説明する。人を先行詞とする目的格のwho/whomも一般英語には存在するが、ここでは要領に明示された基本形を中心にする。whose の関係代名詞用法、非制限用法、関係副詞は体系的には扱わない。
 
 ## 11.3 主格と目的格
-**The boy who lives here is my friend.（ここに住む少年は私の友人です）** の who は関係節の主語。**The book that I bought is interesting.（私が買った本は面白いです）** の that は bought の目的語で、どの本を指すかを限定する制限用法では、書き言葉でも話し言葉でも省略できることがある：**The book I bought is interesting.**。主格 who を安易に省略しない。
+**The boy who lives here is my friend.（ここに住む少年は私の友人です）** の who は関係節の主語。**The book that I bought is interesting.（私が買った本は面白いです）** の that は学校文法では bought の目的語に当たる関係代名詞で、どの本を指すかを限定する制限用法では、書き言葉でも話し言葉でも省略できることがある：**The book I bought is interesting.**。主格の関係代名詞 who は通常省略できない。
 
 ## 11.4 人と物
 人には who/that、物には which/that を使うことが多い。**This is the bag which I lost.（これは私がなくしたかばんです）**。that を使えない構文や、コンマ付きの追加説明などは発展事項として区別する。
