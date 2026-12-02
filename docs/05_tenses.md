@@ -22,7 +22,7 @@ I play tennis on Sundays.（日曜にはテニスをします）と I am playing
 **I won't go tomorrow.（明日は行きません）**、**Will you help me?（手伝ってくれますか）**。won't = will not。**She isn't going to play today.（彼女は今日プレーする予定はありません）**、**Are you going to cook dinner?（夕食を作る予定ですか）**。will と be going to の意味は重なる場合があり、どちらかが常に正しいとは限らない。
 
 ## 5.7 現在完了
-**I have lost my key.（私は鍵をなくしてしまいました）** は過去の紛失が現在に関係する。形は have/has＋過去分詞。過去分詞は動詞の変化形で、**lose → lost → lost**、**go → went → gone** の3番目。**I lost my key yesterday.（私は昨日鍵をなくしました）** は過去時点の出来事として述べ、現在も鍵がないかどうかは文そのものでは示さない。現在完了の I have lost my key. は今の困り事として伝える場面で自然。過去形でも現在の結果が文脈から分かる場合はある。**I have been to Kyoto.（私は京都に行ったことがあります）** は経験。**I have lived here for three years.（私は3年間ここに住んでいます）** は継続。since は起点（**since 2020** 2020年から）、for は期間（**for two days** 2日間）。
+**I have lost my key.（私は鍵をなくしてしまいました）** は過去の紛失が現在に関係する。形は have/has＋過去分詞。過去分詞は動詞の変化形で、**lose → lost → lost**、**go → went → gone** の3番目（原形・過去形・過去分詞の順）。**I lost my key yesterday.（私は昨日鍵をなくしました）** は過去時点の出来事として述べ、現在も鍵がないかどうかは文そのものでは示さない。現在完了の I have lost my key. は今の困り事として伝える場面で自然。過去形でも現在の結果が文脈から分かる場合はある。**I have been to Kyoto.（私は京都に行ったことがあります）** は経験。been は be の過去分詞で、この表現はその場所へ行った経験を述べる。**I have lived here for three years.（私は3年間ここに住んでいます）** は継続。since は起点（**since 2020** 2020年から）、for は期間（**for two days** 2日間）。完了形の have は助動詞なので、否定は **I haven't finished.（私はまだ終えていません）**、疑問は **Have you finished?（もう終えましたか）** のように have 自体を使う。
 
 ## 5.8 現在完了の重要な語
 - 完了・結果：**I've just finished my homework.（宿題をちょうど終えたところです）**。just は直前、already はすでに、yet は疑問・否定で「もう・まだ」。
@@ -38,7 +38,7 @@ I play tennis on Sundays.（日曜にはテニスをします）と I am playing
 **He has been waiting for an hour.（彼は1時間ずっと待っています）**。否定 **He hasn't been waiting long.（彼は長くは待っていません）**、疑問 **How long has he been waiting?（彼はどのくらい待っていますか）**。**I've written three letters.（手紙を3通書きました）** は結果の数、**I've been writing letters.（手紙を書き続けています）** は活動に焦点。完了進行形は現在も継続中の場合に限らず、直前まで続いた活動を表すこともある。
 
 ## 5.11 時間軸
-時制は基準時と出来事の時間との関係を文法的に示す仕組みで、英語の動詞の形には現在時制と過去時制がある。進行・完了は出来事の捉え方を示す「相（アスペクト）」として扱うことが多い。完了の分類は文法体系によって異なる。未来は助動詞などで表し、現在形で未来を述べることもある。
+時制は基準時と出来事の時間との関係を文法的に示す仕組みで、英語の動詞の形には現在時制と過去時制がある。進行・完了は出来事の捉え方を示す「相（アスペクト）」として扱うことが多い。完了の分類は文法体系によって異なる。未来は助動詞などで表し、時刻表などの予定には現在形も使える：**The train leaves at ten tomorrow.（列車は明日10時に出発します）**。
 
 同じ read を使った比較（過去 → 現在）：
 
@@ -58,7 +58,7 @@ I play tennis on Sundays.（日曜にはテニスをします）と I am playing
 4. Perf. prog. ==== |
 ```
 図は上の表と同じ順番で、右端の NOW が現在、* が出来事や基準時を表す。線は意味の注目点を示す模式図で、現在完了の矢印は今とのつながりを示す。完了進行の活動は現在まで、または現在直前まで続く。
-過去形：現在から切り離された過去の出来事・状態に注目。現在完了：過去と現在のつながりに注目。現在完了進行形：現在まで続く活動の経過に注目。否定は **I haven't finished.（私はまだ終えていません）**、疑問は **Have you finished?（もう終えましたか）**。
+過去形：現在から切り離された過去の出来事・状態に注目。現在完了：過去と現在のつながりに注目。現在完了進行形：現在まで続く活動の経過に注目。
 
 ## 5.12 動詞の形を作る
 規則動詞の過去形・過去分詞は多くが -ed。live → lived（住む）、study → studied（勉強する）、stop → stopped（止まる）。短い母音を含む強勢音節が母音字1つ＋子音字1つで終わる場合、stop → stopped のように最後の子音字を重ねることが多い。w、x、y で終わる場合などは重ねない。不規則動詞は三つの形を別に覚える。
