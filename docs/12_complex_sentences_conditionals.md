@@ -19,10 +19,10 @@
 | Who broke the window? | I know who broke the window. | 誰が窓を割ったか知っています。 |
 | Does he like music? | I wonder if he likes music. | 彼が音楽を好きかどうか気になります。 |
 
-最後の if は「もし」ではなく「〜かどうか」。whether もこの意味を表すことがある。間接疑問では疑問文用の do/does/did や主語・助動詞の倒置を使わず、節の中を通常の語順にする。ただし主語を尋ねる who の場合はもともと主語＋動詞なので外見が変わらない。**Do you know where the station is?（駅がどこにあるか知っていますか）** は文全体が質問だから ? を付ける。**I know where the station is.** は文全体が平叙文だから .。
+最後の if は「もし」ではなく「〜かどうか」。whether もこの意味を表すことがある。間接疑問では疑問文用の do/does/did や主語と助動詞の順序を入れ替える倒置を使わず、節の中を通常の語順にする。ただし主語を尋ねる who の場合はもともと主語＋動詞なので外見が変わらない。**Do you know where the station is?（駅がどこにあるか知っていますか）** は文全体が質問だから ? を付ける。**I know where the station is.** は文全体が平叙文だから .。
 
 ## 12.5 間接疑問と名詞を修飾する節の違い
-I know what you bought.（あなたが何を買ったか知っています）の what you bought は know の内容を表す。She told me what she bought.（彼女は何を買ったか私に教えました）は SVOO。the book you bought（あなたが買った本）の you bought は直前の book を修飾する。疑問詞節には「何を・どこに」などの内容があり、名詞を説明する関係節には先行詞がある。
+I know what you bought.（あなたが何を買ったか知っています）の what you bought は know の内容を表す。She told me what she bought.（彼女は何を買ったか私に教えました）は SVOO。the book you bought（あなたが買った本）の you bought は直前の book を修飾する。ここで扱う間接疑問は「何を・どこに」などの疑問への答えを内容とし、名詞を説明する関係節には先行詞がある。ただし what には「〜するもの」という先行詞を含む関係詞の用法もあり、what you bought だけでは区別できない場合がある。本節では「何を買ったか」という間接疑問の読み方を扱う。
 I don't know what to buy.（何を買えばよいか分かりません）は疑問詞＋to不定詞で、I don't know what he bought.（彼が何を買ったか分かりません）のような主語＋動詞の節とは形が違う。
 
 ## 12.6 仮定法の基本
