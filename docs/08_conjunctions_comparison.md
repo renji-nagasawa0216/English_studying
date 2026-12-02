@@ -17,12 +17,12 @@
 | after | 後 | I read a book after I finished dinner.（夕食を終えてから本を読みました） |
 | while | 同時進行など | She sang while she cooked.（料理しながら歌いました） |
 | if | 条件 | If you need help, ask me.（助けが必要なら私に聞いてください） |
-| although | 譲歩（補足） | Although it was cold, we went outside.（寒かったけれど外に出ました） |
+| although | 譲歩（予想に反する事情） | Although it was cold, we went outside.（寒かったけれど外に出ました） |
 
-because の後は節、because of の後は名詞句。**The game was canceled because of the rain.（雨のため試合が中止されました）**。未来の時・条件を表す副詞節では **when he comes tomorrow（彼が明日来るとき）** のように現在形が普通。間接疑問文の **I don't know when he will come.（いつ彼が来るか分かりません）** は know の内容（何が分からないか）を表す節であり、時を追加する副詞節ではないため will が使える。間接疑問は第12章で詳しく学ぶ。
+because の後は節、because of の後は名詞句。**I stayed home because it rained.（雨が降ったので家にいた）** と **I stayed home because of the rain.（雨のため家にいた）** を比較すると、理由は同じだが、it rained は主語と動詞のある節、the rain は名詞句である。**The game was canceled because of the rain.（雨のため試合が中止されました）** のような受動態（第10章）でも使う。未来の時・条件を付け加える節（副詞節）では **when he comes tomorrow（彼が明日来るとき）** のように現在形が普通。間接疑問文の **I don't know when he will come.（いつ彼が来るか分かりません）** は know の内容（何が分からないか）を表す節であり、時を追加する副詞節ではないため will が使える。間接疑問は第12章で詳しく学ぶ。
 
 ## 8.3 比較級・最上級
-**Ken is taller than Tom.（ケンはトムより背が高いです）** は2者を比べる比較級。**Ken is the tallest in his class.（ケンはクラスで一番背が高いです）** は範囲内の最上級。**as tall as（～と同じくらい背が高い）** は原級（比較級・最上級に変えていない基本の形）を用いる。Ken is as tall as Tom.（ケンはトムと同じくらい背が高い）と Ken is taller than Tom. では、同じ人の身長を比べるが、等しいか上回るかが違う。長い形容詞は **more beautiful / most beautiful**、不規則形は **good → better → best**。比較表現で何を比べているかを意識する。
+**Ken is taller than Tom.（ケンはトムより背が高いです）** の taller は程度が上回ることを示す比較級。ここでは二人を比べているが、比較級は二つの集団や時点なども比較できる。**Ken is the tallest in his class.（ケンはクラスで一番背が高いです）** は範囲内の最上級。**as tall as（～と同じくらい背が高い）** は原級（比較級・最上級に変えていない基本の形）を用いる。Ken is as tall as Tom.（ケンはトムと同じくらい背が高い）と Ken is taller than Tom. では、同じ人の身長を比べるが、等しいか上回るかが違う。長い形容詞は **more beautiful / most beautiful**、不規則形は **good → better → best**。比較表現で何を比べているかを意識する。
 
 ## 8.4 比較の形の作り方
 | 原級 | 比較級 | 最上級 |
