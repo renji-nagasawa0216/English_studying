@@ -5,7 +5,7 @@
 ## 4.2 一般動詞
 **I play tennis.（私はテニスをします）**。否定は **I do not play tennis.（私はテニスをしません）**、疑問は **Do you play tennis?（あなたはテニスをしますか）**。do はここでは質問・否定を支える助動詞（別の動詞と組み合わせて文法上の働きを担う動詞）であり「する」という意味ではない。三人称単数現在：**She plays tennis.（彼女はテニスをします）**、**She does not play tennis.（彼女はテニスをしません）**、**Does she play tennis?（彼女はテニスをしますか）**。does の後は原形（辞書の見出しに使う基本の形）play。肯定文では plays に現在・三人称単数の印があり、疑問文・否定文ではその印を does が担う。She plays tennis. → Does she play tennis? → She does not play tennis. の三文で、行う人・動作・対象は同じ。be動詞の文では別に do を加えず、be 自体で疑問・否定を作る。
 ## 4.3 自動詞と他動詞
-**He sleeps.（彼は眠ります）** の sleep は目的語を取らない用法。**He opens the door.（彼はドアを開けます）** の open は目的語を取る用法。一つの動詞が両方の使い方を持つこともある。**The door opens.（ドアが開く）** は自動詞の用法（目的語なし）、**He opens the door.（彼がドアを開ける）** は他動詞の用法（the door が目的語）。同じ open でも使い方と意味の関係が違う。また **He listens to music.（彼は音楽を聴く）** では music は listen の直接の目的語ではなく、前置詞 to の後ろの目的語。日本語の「を」だけで英語の自動詞・他動詞を判断しない。
+**He sleeps.（彼は眠ります）** の sleep は動詞に直接つながる目的語を取らない用法（自動詞）。**He opens the door.（彼はドアを開けます）** の open は the door を直接の目的語に取る用法（他動詞）。一つの動詞が両方の使い方を持つこともある。**The door opens.（ドアが開く）** は自動詞の用法（目的語なし）、**He opens the door.（彼がドアを開ける）** は他動詞の用法（the door が目的語）。同じ open でも使い方と意味の関係が違う。また **He listens to music.（彼は音楽を聴く）** では music は listen の直接の目的語ではなく、前置詞 to の後ろの目的語。日本語の「を」だけで英語の自動詞・他動詞を判断しない。
 ## 4.4 命令文と感嘆文
 **Open the door.（ドアを開けてください）** は主語 you を通常省く命令文。**Don't run.（走らないでください）** は否定の命令。**What a beautiful flower!（なんて美しい花でしょう）** は感嘆文。**How beautiful!（なんて美しいのでしょう）** は形容詞を強調する。
 ## 4.5 there is と短縮形
