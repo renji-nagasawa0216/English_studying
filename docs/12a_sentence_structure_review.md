@@ -24,8 +24,8 @@ give などは **She gave a ticket to me.（彼女は切符を私にくれまし
 
 ## 2.9 単文・重文・複文
 - 単文：**I went home.（私は帰宅しました）**。基本的な学校文法では、独立した節が一つで、主語・定形動詞を備えた従属節を含まない文を指す。定形動詞とは、時制や主語との一致を担う動詞の形（went、is、can など）である。
-- 重文：**I went home, and my brother stayed at school.（私は帰宅し、弟は学校に残りました）**。独立した節（それぞれ単独で文になれる部分）を対等に結ぶ。
-- 複文：**I went home because I felt sick.（気分が悪かったので帰宅しました）**。主節（文全体の中心となる節 I went home）に、従属節（別の節に組み込まれる節 because I felt sick）が理由を加える。
+- 重文：**I went home, and my brother stayed at school.（私は帰宅し、兄／弟は学校に残りました）**。独立した節（それぞれ単独で文になれる部分）を対等に結ぶ。
+- 複文：**I went home because I felt sick.（気分が悪かったので帰宅しました）**。主節の中心部分 I went home に、従属節（別の節に組み込まれる節 because I felt sick）が理由を加える。
 
 接続詞でつなぐ語句の種類に注目する。I like tea and coffee.（私は紅茶とコーヒーが好きです）は名詞を結んでおり、重文ではない。
 
