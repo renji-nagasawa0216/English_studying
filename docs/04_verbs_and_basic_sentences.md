@@ -17,7 +17,7 @@
 **I play tennis.（私はテニスをします）**。否定は **I do not play tennis.（私はテニスをしません）**、疑問は **Do you play tennis?（あなたはテニスをしますか）**。do はここでは質問・否定を支える助動詞（別の動詞と組み合わせて文法上の働きを担う動詞）であり「する」という意味ではない。三人称単数現在：**She plays tennis.（彼女はテニスをします）**、**She does not play tennis.（彼女はテニスをしません）**、**Does she play tennis?（彼女はテニスをしますか）**。does の後は原形（辞書の見出しに使う基本の形）play。肯定文では plays に現在・三人称単数の印があり、疑問文・否定文ではその印を does が担う。She plays tennis. → Does she play tennis? → She does not play tennis. の三文で、行う人・動作・対象は同じ。be動詞の文では別に do を加えず、be 自体で疑問・否定を作る。
 
 ## 4.4 人称と短縮形
-人称は話し手（1人称）、聞き手（2人称）、それ以外（3人称）を区別する。we は1人称複数、you は2人称単数・複数、they は3人称複数。一般動詞の三単現の -s/-es は「3人称・単数・現在」の三条件がそろい、その一般動詞自身が時制を担う場合に付く。否定・疑問で does がある場合や法助動詞 can などの後では原形を使う。名詞句が長くても中心の名詞を見て判断する。
+人称は話し手（1人称）、聞き手（2人称）、それ以外（3人称）を区別する。we は1人称複数、you は2人称単数・複数、they は3人称複数。一般動詞の三単現の -s/-es は「3人称・単数・現在」の三条件がそろい、その一般動詞自身が時制を担う場合に付く。否定・疑問で does がある場合やcan など（第6章で扱う法助動詞）の後では原形を使う。名詞句が長くても中心の名詞を見て判断する。
 My two friends like music.（私の友人2人は音楽が好きです）では friends が複数、My friend from Canada likes music.（カナダ出身の友人は音楽が好きです）では friend が単数。
 短縮形 I'm = I am、you're = you are、he's = he is（文脈により he has）、aren't = are not、isn't = is not、wasn't = was not、weren't = were not。所有の 's との区別は3章。短縮形は会話やくだけた文でよく使う。
 
