@@ -1,10 +1,11 @@
 # 第7章 形容詞・副詞・前置詞
+第2章で学んだ文の骨格に説明を加える方法を学ぶ。形容詞・副詞・前置詞は単語の品詞だが、修飾語は文中の働きである。形容詞が補語になる場合も、前置詞を中心としたまとまりが修飾語になる場合もある。
 ## 7.1 形容詞
 **a small house（小さい家）** の small は名詞の前で説明する。**The house is small.（その家は小さいです）** では補語。英語では名詞を直接修飾する形容詞の多くが名詞の前に来る。ただし補語や一部の後置修飾は別の働きである。
 ## 7.2 副詞
 **She speaks slowly.（彼女はゆっくり話します）** は動作の様子。**He is very tall.（彼はとても背が高いです）** は形容詞の程度。頻度副詞 usually は一般動詞の前、be動詞の後が基本：**I usually walk.（私は普段歩きます）**、**She is usually busy.（彼女は普段忙しいです）**。
 ## 7.3 前置詞
-前置詞は名詞などの前に置き、場所・時間・関係を表す。**in the box（箱の中に）**、**on the table（テーブルの上に）**、**at six（6時に）**、**on Monday（月曜日に）**、**in April（4月に）**。in/on/at は「中/上/点」という目安で理解すると便利だが、慣用的な組合せも覚える。
+前置詞は名詞句などと組み合わせ、場所・時間・関係を表す。**The book on the desk is mine.（机の上の本は私のもの）** では on the desk 全体が book を説明し、**I put the book on the desk.（本を机の上に置いた）** では同じまとまりが置く場所を示す。on は前置詞、on the desk は前置詞句であり、単語の品詞とまとまりの働きは別である。**in the box（箱の中に）**、**on the table（テーブルの上に）**、**at six（6時に）**、**on Monday（月曜日に）**、**in April（4月に）**。in/on/at は「中/上/点」という目安で理解すると便利だが、慣用的な組合せも覚える。
 ## 7.4 数量
 **many books（多くの本）** は可算名詞、**much water（多くの水）** は不可算名詞。**some apples（いくつかのリンゴ）**、**some milk（いくらかの牛乳）**。疑問・否定では any がよく用いられるが、勧誘では **Would you like some tea?（お茶はいかがですか）** のように some を使う。
 ## 7.5 語法と熟語
@@ -52,7 +53,7 @@
 | about | 話題・概数 | about Japan（日本について） |
 | without | 〜なしで | without sugar（砂糖なしで） |
 
-**I'll stay here until five.（5時までここにいます）** は継続、**I'll finish it by five.（5時までにそれを終えます）** は締め切り。**We arrived at the station.（駅に着きました）** と **We arrived in Tokyo.（東京に着きました）** のように語の組合せでも覚える。前置詞の後に代名詞が来るなら目的格（for me）、動詞の動作を表すなら動名詞が基本（before leaving：出発する前に）。
+**I'll stay here until five.（5時までここにいます）** は継続、**I'll finish it by five.（5時までにそれを終えます）** は締め切り。**We arrived at the station.（駅に着きました）** と **We arrived in Tokyo.（東京に着きました）** のように語の組合せでも覚える。前置詞の後に人称代名詞が来るなら目的格（for me）、動詞の動作を表すまとまりなら -ing 形が基本（before leaving：出発する前に）。この使い方を動名詞と呼び、第9章で学ぶ。
 
 ## 7.9 確認問題
 1. She speaks English (good/well).
