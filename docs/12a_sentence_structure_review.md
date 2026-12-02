@@ -1,6 +1,6 @@
 # 第2章 応用編：文の構造を学び直す
 
-第2章で学んだ5文型を、第4〜12章の知識で読み直す。ここでは文型の O や C の位置に、単語だけでなく長いまとまりが入る仕組みを確認する。元の章の続きとして節番号2.7〜2.11を維持する。
+第2章で学んだ5文型を、第4〜12章の知識で読み直す。ここでは文型の O や C の位置に、単語だけでなく長いまとまりが入る仕組みを確認する。元の章の続きとして節番号2.7〜2.11を維持する。[第2章の基礎編](02_sentence_structure.md)も参照できる。
 
 ## 2.7 目的語が長くなる場合
 目的語は名詞1語だけとは限らない。
@@ -41,6 +41,8 @@ give などは **She gave a ticket to me.（彼女は切符を私にくれまし
 She helped me carry my bag.（彼女は私がかばんを運ぶのを手伝ってくれました）の carry は原形不定詞で、実際に運ぶ人は me。help＋人＋to＋原形も可能である。make＋人＋原形（させる）、let＋人＋原形（させてあげる）と意味を区別する。
 We keep the room clean.（私たちは部屋をきれいに保っています）では room が目的語、clean が補語。She made me happy.（彼女は私を幸せにしました）の happy は形容詞補語で、She made me laugh.（彼女は私を笑わせました）の laugh は原形不定詞。目的語がどの状態になるか、または何をするかを考える。
 渡す物が it などの代名詞の場合は、基本として She gave it to him.（彼女はそれを彼に渡しました）を覚える。
+
+次は[第13章 発音と聞き取り](13_pronunciation_listening.md)へ進む。
 
 ## 参考資料
 - [British Council Clause structure and verb patterns](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/clause-structure-verb-patterns)
