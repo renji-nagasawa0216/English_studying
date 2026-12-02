@@ -10,7 +10,9 @@ Ken          wrote        this letter.
   │                          │
   └────── by Ken へ          └── 主語へ
 This letter    was written    by Ken.
-```**English is spoken here.（ここでは英語が話されています）** のように動作主を省くのも普通。
+```
+
+**English is spoken here.（ここでは英語が話されています）** のように動作主を省くのも普通。
 
 ## 10.2 能動態と受動態の対応
 **Many people use this room.（多くの人がこの部屋を使います）** → **This room is used by many people.（この部屋は多くの人に使われています）**。能動文の目的語が受動文の主語になり、動詞はbe＋過去分詞になる。必要な場合に動作主を by で示す。動作主が不明・自明・重要でない場合、by句は普通省く。
@@ -24,7 +26,7 @@ This letter    was written    by Ken.
 | 否定 | This box cannot be opened. | この箱は開けられません。 |
 | 疑問 | Was the shop cleaned? | 店は掃除されましたか。 |
 
-助動詞の後は be の原形。過去分詞はそのまま。**This book was written in English.（この本は英語で書かれました）**。in English は言語、by は動作主を表し、機械的に by を付けない。**The cup is made of glass.（そのカップはガラス製です）** の of は材質。
+can や will などの法助動詞の直後は be の原形。過去分詞はそのまま。**This book was written in English.（この本は英語で書かれました）**。in English は言語、by は動作主を表し、機械的に by を付けない。**The cup is made of glass.（そのカップはガラス製です）** の of は材質。
 
 ## 10.3 受動態の否定・疑問
 **The door was not opened.（ドアは開けられませんでした）**、**Was the door opened?（ドアは開けられましたか）**。目的語を取らない自動詞の用法は、通常の「目的語を主語にする」受動態にはできない。
