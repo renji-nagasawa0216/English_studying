@@ -1,7 +1,7 @@
 # 第4章 動詞と基本文
 第2章で学んだ文の骨格を、主語の違いや否定・質問に応じて組み替える。まず人称（話し手 I/we、聞き手 you、それ以外 he/she/it/they や名詞）を区別する。単数・複数は第3章を参照。
 ## 4.1 be動詞
-**I am a student.（私は生徒です）**、**She is busy.（彼女は忙しいです）**、**They are here.（彼らはここにいます）**。be動詞は状態・存在などを表し、主語に応じて am/is/are が変わる。否定は **She is not busy.（彼女は忙しくありません）**。疑問文は **Is she busy?（彼女は忙しいですか）**。応答は **Yes, she is.（はい、そうです）**。
+**I am a student.（私は生徒です）**、**She is busy.（彼女は忙しいです）**、**They are here.（彼らはここにいます）**。be動詞は主語が何であるか（a student）、どんな状態か（busy）、どこにいるか（here）などを表す。日本語の「です」と常に一対一に対応するわけではない。主語の人称・数に合わせて am/is/are が変わることを一致という。否定は **She is not busy.（彼女は忙しくありません）**。疑問文は **Is she busy?（彼女は忙しいですか）**。応答は **Yes, she is.（はい、そうです）**。
 ## 4.2 一般動詞
 **I play tennis.（私はテニスをします）**。否定は **I do not play tennis.（私はテニスをしません）**、疑問は **Do you play tennis?（あなたはテニスをしますか）**。do はここでは質問・否定を支える助動詞（別の動詞と組み合わせて文法上の働きを担う動詞）であり「する」という意味ではない。三人称単数現在：**She plays tennis.（彼女はテニスをします）**、**She does not play tennis.（彼女はテニスをしません）**、**Does she play tennis?（彼女はテニスをしますか）**。does の後は原形（辞書の見出しに使う基本の形）play。肯定文では plays に現在・三人称単数の印があり、疑問文・否定文ではその印を does が担う。She plays tennis. → Does she play tennis? → She does not play tennis. の三文で、行う人・動作・対象は同じ。be動詞の文では別に do を加えず、be 自体で疑問・否定を作る。
 ## 4.3 自動詞と他動詞
@@ -10,7 +10,7 @@
 **Open the door.（ドアを開けてください）** は主語 you を通常省く命令文。**Don't run.（走らないでください）** は否定の命令。**What a beautiful flower!（なんて美しい花でしょう）** は感嘆文。**How beautiful!（なんて美しいのでしょう）** は形容詞を強調する。
 ## 4.5 there is と短縮形
 **There is a cat in the room.（部屋に猫が1匹います）** は新たな存在を紹介する。複数なら **There are two cats.（猫が2匹います）**。**isn't, don't, doesn't** の短縮形は会話でよく使われる。
-## まとめと確認
+## ここまでの確認
 be動詞の疑問文では be を前に出し、一般動詞の現在形では do/does を使う。**Does he like milk?（彼は牛乳が好きですか）** が正しく、**Does he likes milk?** は誤文。
 
 ## 4.6 be動詞の活用と短い応答
