@@ -29,18 +29,18 @@ give などは **She gave a ticket to me.（彼女は切符を私にくれまし
 
 接続詞でつなぐ語句の種類に注目する。I like tea and coffee.（私は紅茶とコーヒーが好きです）は名詞を結んでおり、重文ではない。
 
-## 2.10 確認問題
+## 2.10 原形不定詞の help と補語
+She helped me carry my bag.（彼女は私がかばんを運ぶのを手伝ってくれました）の carry は原形不定詞で、実際に運ぶ人は me。help＋人＋to＋原形も可能である。make＋人＋原形（させる）、let＋人＋原形（させてあげる）と意味を区別する。
+We keep the room clean.（私たちは部屋をきれいに保っています）では room が目的語、clean が補語。She made me happy.（彼女は私を幸せにしました）の happy は形容詞補語で、She made me laugh.（彼女は私を笑わせました）の laugh は原形不定詞。目的語がどの状態になるか、または何をするかを考える。
+渡す物が it などの代名詞の場合は、基本として She gave it to him.（彼女はそれを彼に渡しました）を覚える。
+
+## 2.11 確認問題
 1. The soup smells good.（そのスープはいい匂いがする）の補語は何か。
 2. She showed me a picture.（彼女は私に写真を見せた）の間接目的語と直接目的語を答える。
 3. Let him ___ the game.（彼にその試合を見させてください；watchを適切な形に）
 4. I stayed home because it was cold.（寒かったので家にいた）は単文・重文・複文のどれか。
 
 解答: 1. good 2. me / a picture 3. watch 4. 複文。
-
-## 2.11 原形不定詞の help と補語
-She helped me carry my bag.（彼女は私がかばんを運ぶのを手伝ってくれました）の carry は原形不定詞で、実際に運ぶ人は me。help＋人＋to＋原形も可能である。make＋人＋原形（させる）、let＋人＋原形（させてあげる）と意味を区別する。
-We keep the room clean.（私たちは部屋をきれいに保っています）では room が目的語、clean が補語。She made me happy.（彼女は私を幸せにしました）の happy は形容詞補語で、She made me laugh.（彼女は私を笑わせました）の laugh は原形不定詞。目的語がどの状態になるか、または何をするかを考える。
-渡す物が it などの代名詞の場合は、基本として She gave it to him.（彼女はそれを彼に渡しました）を覚える。
 
 次は[第13章 発音と聞き取り](13_pronunciation_listening.md)へ進む。
 
