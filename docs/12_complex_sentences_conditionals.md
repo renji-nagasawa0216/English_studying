@@ -47,7 +47,7 @@ if節で過去形を用いるのは、ここでは過去時刻ではなく現実
 I know what you bought.（あなたが何を買ったか知っています）の what you bought は know の内容を表す。She told me what she bought.（彼女は何を買ったか私に教えました）は SVOO。the book you bought（あなたが買った本）の you bought は直前の book を修飾する。疑問詞節には「何を・どこに」などの内容があり、名詞を説明する関係節には先行詞がある。
 I don't know what to buy.（何を買えばよいか分かりません）は疑問詞＋to不定詞で、I don't know what he bought.（彼が何を買ったか分かりません）のような主語＋動詞の節とは形が違う。
 
-ここまで学んだら、[第2章の応用編（2.7〜2.11）](02_sentence_structure.md)に戻り、長い目的語・原形不定詞・単文／重文／複文を文型として整理する。第2章の確認問題もこの時点で解く。
+ここまで学んだら、[第2章の応用編（2.7〜2.11）](12a_sentence_structure_review.md)へ進み、長い目的語・原形不定詞・単文／重文／複文を文型として整理する。応用編の確認問題もこの時点で解く。
 
 ## 参考資料
 - [文部科学省 中学校学習指導要領解説](https://www.mext.go.jp/content/20210531-mxt_kyoiku01-100002608_010.pdf)
