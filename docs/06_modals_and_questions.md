@@ -1,13 +1,13 @@
 # 第6章 助動詞と疑問文
 ## 6.1 助動詞
-第4〜5章の do（否定・疑問）、be（進行形）、have（完了形）も助動詞として働く。本節では特に法助動詞を学ぶ。法助動詞は動詞と組み合わせて能力・可能性・必要性・意志などを表す。法・モダリティとは、事実を述べるだけでなく、可能か、必要か、確かかなど話し手が出来事をどう位置づけるかという観点。法助動詞はそれを表す手段の一つである。**I can swim.（私は泳げます）**、**You must wear a helmet.（あなたはヘルメットを着用しなければなりません）**、**You should rest.（あなたは休んだ方がいいです）**、**It may rain.（雨が降るかもしれません）**。can/must/may/should/will の直後には動詞の原形を置く。例えば He may come.（来るかもしれない）と He must come.（来なければならない）は主語・動作が同じで、可能性と必要性の違いを表す。**He can swims.** は誤文。**Must I go?（私は行かなければなりませんか）** のように助動詞を主語の前に出す。
+第4〜5章の do（否定・疑問）、be（進行形）、have（完了形）も助動詞として働く。本節では特に法助動詞を学ぶ。法助動詞は動詞と組み合わせて能力・可能性・必要性・意志などを表す。モダリティとは、可能か、必要か、確かかなど、話し手が出来事をどう位置づけるかという意味の観点。法（mood）はそれに関連する文法上の形式の分類で、モダリティと完全に同じ概念ではない。法助動詞はモダリティを表す手段の一つである。**I can swim.（私は泳げます）**、**You must wear a helmet.（あなたはヘルメットを着用しなければなりません）**、**You should rest.（あなたは休んだ方がいいです）**、**It may rain.（雨が降るかもしれません）**。can/must/may/should/will の直後には動詞の原形を置く。例えば He may come.（来るかもしれない）と He must come.（来なければならない）は主語・動作が同じで、可能性と必要性の違いを表す。**He can swims.** は誤文。**Must I go?（私は行かなければなりませんか）** のように助動詞を主語の前に出す。
 ## 6.2 禁止と不必要
 **You must not enter.（入ってはいけません）** は禁止、**You don't have to enter.（入る必要はありません）** は不要。「してはいけない」と「しなくてもよい」を混同しない。**May I come in?（入ってもよいですか）** は丁寧な許可の質問。
 ## 6.3 疑問詞
 **What is this?（これは何ですか）**、**Who is she?（彼女は誰ですか）**、**Where do you live?（どこに住んでいますか）**、**When did you arrive?（いつ到着しましたか）**、**Why are you sad?（なぜ悲しいのですか）**、**How do you go to school?（どうやって学校へ行きますか）**。疑問詞は、答えの分からない部分を尋ねる語。**Ken broke the window.（ケンが窓を割った）** の Ken を Who に替えると Who broke the window? となる。一方 the window を what に替えて尋ねると What did Ken break?（ケンは何を割ったのか）となり、what を前に出して did＋原形を使う。疑問詞が主語自身なら **Who broke the window?（誰が窓を割ったのですか）** と通常 do を使わない。
 ## 6.4 疑問詞の組み合わせ
 **How many books do you have?（何冊本を持っていますか）** は数えられる数、**How much water do you need?（水はどのくらい必要ですか）** は量。**Which book do you want?（どの本が欲しいですか）** は候補の選択を尋ねる。
-## まとめと確認
+## ここまでの確認
 助動詞の後は原形。疑問詞の後も、その疑問詞が主語かどうかで語順が変わる。
 
 ## 6.5 助動詞の意味と形
@@ -58,4 +58,5 @@ What time do you get up?（何時に起きますか）と When do you get up?（
 How much is this T-shirt?（このTシャツはいくらですか）は価格を尋ねる。How tall are you?（身長はどれくらいですか）、How high is the mountain?（山の高さはどのくらいですか）のように how＋形容詞で程度を尋ねられる。
 
 ## 参考資料
+- [British Council Verb phrases](https://learnenglish.britishcouncil.org/free-resources/grammar/english-grammar-reference/verb-phrases)
 - [British Council LearnEnglish](https://learnenglish.britishcouncil.org/)
