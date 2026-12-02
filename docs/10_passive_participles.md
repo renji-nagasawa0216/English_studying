@@ -5,11 +5,14 @@
 **Ken wrote this letter.（ケンがこの手紙を書きました）** は動作する人が主語。**This letter was written by Ken.（この手紙はケンによって書かれました）** は手紙に注目する受動態。基本形は be動詞＋過去分詞で、時制は be またはそれに先立つ助動詞が担う。能動文・受動文で書いた人と書かれた物の関係は同じだが、何を話題にするかが変わる。手紙の由来を説明するなら受動文が自然な場合がある。
 
 ```text
-Ken          wrote        this letter.
-書く人(S)    動詞(V)       書かれた物(O)
-  │                          │
-  └────── by Ken へ          └── 主語へ
-This letter    was written    by Ken.
+能動文  [Ken]          [wrote]        [this letter]
+          S               V                 O
+          │               │                 │
+          ▼               ▼                 ▼
+変換     by Ken        was written       This letter
+
+受動文  [This letter] [was written] [by Ken]
+             S              V         動作主
 ```
 
 **English is spoken here.（ここでは英語が話されています）** のように動作主を省くのも普通。
@@ -35,13 +38,13 @@ can や will などの法助動詞の直後は be の原形。過去分詞はそ
 **The door was closed by Ken.（ドアはケンによって閉められました）** は動作。**The door was closed when I arrived.（着いたときドアは閉まっていました）** は文脈によって閉じた状態を表す。be＋過去分詞に見える形が必ず動作を表すとは限らない。
 
 ## 10.5 分詞による修飾
-**a sleeping baby（眠っている赤ちゃん）** は現在分詞 sleeping が動作中の名詞を説明する。**a broken window（壊れた窓）** は過去分詞 broken が状態を説明する。**the girl standing by the door（ドアのそばに立っている少女）** のように長い説明は後ろに置く。
+**a sleeping baby（眠っている赤ちゃん）** は現在分詞 sleeping が baby の状態を説明する。**a broken window（壊れた窓）** は過去分詞 broken が状態を説明する。**the girl standing by the door（ドアのそばに立っている少女）** のように長い説明は後ろに置く。
 
 ## 10.6 分詞の位置と働き
 **a running dog（走っている犬）**、**a used bike（中古の自転車）**。単語一つの説明は名詞の前に置くことが多い。**the boy running in the park（公園で走っている少年）**、**the bike used by my brother（兄／弟が使っている自転車）** では説明が長いので名詞の後ろに置く。
 現在分詞は修飾される名詞自身が動作する関係、過去分詞はその名詞が動作を受ける関係を表すことが多い。ただし **a fallen leaf（落ち葉）** のように自動詞の完了状態を表す過去分詞もある。「現在分詞」「過去分詞」は動詞の形の名前で、現在・過去の時刻をそれ自体で表すわけではない。I saw a sleeping baby yesterday.（昨日、眠っている赤ちゃんを見た）のように過去の場面でも sleeping の形を使える。
 
-**The girl is singing.（少女は歌っています）** は進行形。**The girl singing on the stage is my sister.（舞台で歌っている少女は私の姉／妹です）** は singing on the stage が girl を説明し、文全体の動詞は is。長い名詞句の中の分詞を文全体の時制を担う動詞と混同しない。
+**The girl is singing.（少女は歌っています）** は進行形。**The girl singing on the stage is my sister.（舞台で歌っている少女は私の姉／妹です）** は singing on the stage が girl を説明し、文全体の時制を担う動詞は is。長い名詞句の中の分詞を文全体の時制を担う動詞と混同しない。
 
 同じ sing の -ing 形を比較する。
 
