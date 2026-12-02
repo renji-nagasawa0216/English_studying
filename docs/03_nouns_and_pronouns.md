@@ -14,7 +14,7 @@
 **Cats are friendly.（猫は人なつこいです）** は種類全般を述べる複数名詞。**Water is important.（水は大切です）** は不可算名詞一般。特定の水なら **The water in this bottle is cold.（この瓶の水は冷たいです）**。固有名詞 Japan は通常冠詞なしだが the United States のような例外もある。日本語ではどちらも「水」と訳せるが、Water is important. は水一般、The water is cold. はその場で特定できる水について述べる。冠詞の有無は訳語だけでなく話し手と聞き手が何を共有しているかで判断する。
 
 ## 3.5 代名詞
-人や物を指したり、名詞句の代わりとして働いたりする語が代名詞。繰り返しを避ける働きもある。**Ken is a student. He is kind.（ケンは生徒です。彼は親切です）**。主格 I/you/he/she/it/we/they、目的格 me/you/him/her/it/us/them、所有を表す my/your/his/her/its/our/their、所有代名詞 mine/yours/his/hers/ours/theirs を使い分ける。**This is my bag.（これは私のかばんです）** と **This bag is mine.（このかばんは私のものです）** を比較しよう。
+人や物を指したり、名詞句の代わりとして働いたりする語が代名詞。繰り返しを避ける働きもある。**Ken is a student. He is kind.（ケンは生徒です。彼は親切です）**。主格 I/you/he/she/it/we/they、目的格 me/you/him/her/it/us/them、名詞の前で所有を表す所有限定詞 my/your/his/her/its/our/their、所有代名詞 mine/yours/his/hers/ours/theirs を使い分ける。**This is my bag.（これは私のかばんです）** と **This bag is mine.（このかばんは私のものです）** を比較しよう。
 
 ## 3.6 複数形・所有格の作り方
 | 形 | 例 | 基本 |
